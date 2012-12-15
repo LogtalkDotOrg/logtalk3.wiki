@@ -1,0 +1,66 @@
+Developer Tools
+===============
+
+Text editing and code publishing support
+----------------------------------------
+
+Logtalk includes support for several text editors (providing text editing services such as syntax highlight, code completion, code folding, templates, and snippets) and syntax highlighters (used for publishing source code on e.g Trac, Wikis, and web pages).
+
+Logtalk built-in debugger
+-------------------------
+
+Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *Procedure Box model* found on most Prolog compilers. 
+
+Logtalk entity diagram tool
+---------------------------
+
+Logtalk includes an entity diagram tool that can generate [.dot files](http://en.wikipedia.org/wiki/DOT_language) with diagrams for all entities on a source file or all entities on a library of source files. The `.dot` files can easily be converted into several formats such as PDF and PS. See the `diagrams` tool in the current Logtalk distribution for details.
+
+Logtalk on-line help
+--------------------
+
+Basic help is available from the Logtalk interpreter command-line. See the `help` tool in the current Logtalk distribution for details.
+
+Integration with SWI-Prolog native tools
+----------------------------------------
+
+Logtalk supports [SWI-Prolog](http://www.swi-prolog.org/) `make/0`, `consult/1` (to load Logtalk source files), the graphical profiler, and the graphical tracer. The latest development versions of both Logtalk and SWI-Prolog are required. See the default Logtalk `settings.lgt` file for the necessary settings to use the graphical tracer.
+
+Integration with YAP native profilers
+-------------------------------------
+
+Logtalk supports the [YAP](http://www.cos.ufrj.br/~vitor/Yap/) tick and count profilers. See the `profiler` tool in the current Logtalk distribution for details.
+
+Integration with SICStus Prolog native profilers
+------------------------------------------------
+
+Logtalk supports the [SICStus Prolog 4](http://www.sics.se/isl/sicstus.html) profiler. See the `profiler` tool in the current Logtalk distribution for details.
+
+Integration with PDT
+--------------------
+
+[PDT](https://sewiki.iai.uni-bonn.de/research/pdt/start) is a free Prolog IDE provided as a plug-in for the Eclipse IDE. PDT is being extended with Logtalk support.
+
+PDT currently requires a recent version of SWI-Prolog. It's possible to start up Logtalk automatically by configuring PDT runtime preferences. The configuration depends on the operating-system. After installing Logtalk and setting the `LOGTALKHOME` and `LOGTALKUSER` environment variables, open Eclipse preferences, select PDT runtime preferences, and enter the following configuration data for the SWI-Prolog executable and for the extra environment variables (change the paths to match your SWI-Prolog and Logtalk installations and your home directory):
+
+* MacOS X:
+
+        /Users/pmoura/bin/swipl -s /opt/local/share/logtalk/integration/logtalk_swi.pl
+        DISPLAY=:0.0, HOME=/Users/pmoura, LOGTALKHOME=/opt/local/share/logtalk, LOGTALKUSER=/Users/pmoura/logtalk
+
+Notes: full paths should be used; no quotes should be used.
+
+* Windows:
+
+        cmd.exe /c start "cmdwindow" /min "C:\Program Files\pl\bin\swipl-win.exe" -f "%LOGTALKHOME%\integration\logtalk_swi.pl"
+
+Notes: if you're using a recent SWI-Prolog development version you may use the `-s` option instead of `-f`.
+
+* Linux:
+
+        /usr/bin/swipl -L4m -G4m -T4m -s /usr/share/logtalk/integration/logtalk_swi.pl
+        LOGTALKHOME=/usr/share/logtalk, LOGTALKUSER=/home/pmoura/logtalk
+
+Notes: full paths should be used; no quotes should be used.
+
+Logtalk 2.43.0 or a later version with the `source_data` compiler flag turned `on` is necessary for using PDT. Currently supported PDT features include consulting Logtalk source files, the source file outline (which requires the source code to be consulted first), and selecting a goal and searching for all declarations and definitions (you must select the whole goal and control-click on the selection).
