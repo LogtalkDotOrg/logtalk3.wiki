@@ -5,13 +5,13 @@ Logtalk is an Open source object-oriented logic programming language. The `logta
 Starting points
 ---------------
 
-Follow the instructions on the [Running Developer Versions](wiki/Running-Developer-Versions) page for downloading, installing, and running Logtalk developer versions. To follow up on the Logtalk development, subscribe to one of the RSS feeds available in this site.
+Follow the instructions on the [Running Developer Versions](wiki/Running-Developer-Versions) page for downloading, installing, and running Logtalk developer versions. To follow up on the Logtalk development, subscribe to the [commits RSS feed](https://github.com/LogtalkDotOrg/logtalk3/commits/master.atom).
 
-For reporting bugs, submitting contributions, and making enhancements requests you may use the `Issues` link above. Before opening a new ticket, please check the current active tickets by using the View Tickets link above.
+For reporting bugs, submitting contributions, and making enhancements requests you may use the [Issues](https://github.com/LogtalkDotOrg/logtalk3/issues) link above. But please check first for duplicates.
 
 Code contributions are most welcome and should follow whenever possible the Logtalk [Coding Guidelines](wiki/Coding-Guidelines).
 
-For developing Logtalk applications, several [Developer Tools](wiki/Developer-Tools) are available.
+For developing Logtalk applications, several [Developer Tools](wiki/Developer-Tools) are available, most of them included in the Logtalk distribution.
 
 Other useful resources
 ----------------------
