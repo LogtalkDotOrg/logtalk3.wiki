@@ -6,8 +6,8 @@ Text editing and code publishing support
 
 Logtalk includes support for several text editors (providing text editing services such as syntax highlight, code completion, code folding, templates, and snippets) and syntax highlighters (used for publishing source code on e.g Trac, Wikis, and web pages).
 
-Logtalk built-in debugger
--------------------------
+Logtalk debugger
+----------------
 
 Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *Procedure Box model* found on most Prolog compilers. 
 
@@ -24,7 +24,7 @@ Basic help is available from the Logtalk interpreter command-line. See the `help
 Integration with SWI-Prolog native tools
 ----------------------------------------
 
-Logtalk supports [SWI-Prolog](http://www.swi-prolog.org/) `make/0`, `consult/1` (to load Logtalk source files), the graphical profiler, and the graphical tracer. The latest development versions of both Logtalk and SWI-Prolog are required. See the default Logtalk `settings.lgt` file for the necessary settings to use the graphical tracer.
+Logtalk supports [SWI-Prolog](http://www.swi-prolog.org/) `make/0`, `consult/1` (to load Logtalk source files), the graphical profiler, and the graphical tracer. Recent versions of both Logtalk and SWI-Prolog are required. See the default Logtalk `settings.lgt` file for the necessary settings to use the graphical tracer.
 
 Integration with YAP native profilers
 -------------------------------------
