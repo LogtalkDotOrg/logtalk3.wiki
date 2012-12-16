@@ -9,9 +9,9 @@ Follow the instructions on the [Running Developer Versions](wiki/Running-Develop
 
 For reporting bugs, submitting contributions, and making enhancements requests you may use the `Issues` link above. Before opening a new ticket, please check the current active tickets by using the View Tickets link above.
 
-Code contributions are most welcome and should follow whenever possible the Logtalk [Coding Guidelines](Coding-Guidelines).
+Code contributions are most welcome and should follow whenever possible the Logtalk [Coding Guidelines](wiki/Coding-Guidelines).
 
-For developing Logtalk applications, several [Developer Tools](Developer-Tools) are available.
+For developing Logtalk applications, several [Developer Tools](wiki/Developer-Tools) are available.
 
 Other useful resources
 ----------------------
