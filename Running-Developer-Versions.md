@@ -64,7 +64,7 @@ If you want to run both stable and development versions of Logtalk on a POSIX sy
 The `install.sh` shell script accepts a prefix and thus can also be used non-administrative users. For example:
 
     $ cd lgt3git/scripts
-    $ ./install.sh $HOME
+    $ ./install.sh -p $HOME
 
 Logtalk development versions are identified by the name that will be used once they become the next stable version. Thus, simply use the `logtalk_version_select` command to switch between versions. For example:
 
