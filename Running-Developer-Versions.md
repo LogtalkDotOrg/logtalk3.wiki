@@ -61,7 +61,7 @@ If you want to run both stable and development versions of Logtalk on a POSIX sy
     $ cd lgt3git/scripts
     $ sudo ./install.sh
 
-The `install.sh` shell script accepts a prefix and thus can also be used non-administrative users. For example:
+The `install.sh` shell script accepts an optional prefix and thus can also be used non-administrative users. For example:
 
     $ cd lgt3git/scripts
     $ ./install.sh -p $HOME
