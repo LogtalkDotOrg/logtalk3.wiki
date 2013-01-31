@@ -11,10 +11,20 @@ Logtalk debugger
 
 Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *Procedure Box model* found on most Prolog compilers. 
 
+Logtalk documenting tool
+------------------------
+
+Logtalk includes a source documenting tool, `lgtdoc`, which uses reflection to extract and output to XML files documenting information about compiled source files. The tool includes ready to use scripts and stylesheets to convert the generated XML documenting files to e.g. (X)HTML and PDF.
+
 Logtalk entity diagram tool
 ---------------------------
 
 Logtalk includes an entity diagram tool that can generate [.dot files](http://en.wikipedia.org/wiki/DOT_language) with diagrams for all entities on a source file or all entities on a library of source files. The `.dot` files can easily be converted into several formats such as PDF and PS. See the `diagrams` tool in the current Logtalk distribution for details.
+
+Logtalk unit testing tool
+-------------------------
+
+Logtalk includes a unit test tool, `lgtunit`, which supports several dialects for writing unit tests with optional code coverage analysis.
 
 Logtalk on-line help
 --------------------
@@ -24,7 +34,7 @@ Basic help is available from the Logtalk interpreter command-line. See the `help
 Integration with SWI-Prolog native tools
 ----------------------------------------
 
-Logtalk supports [SWI-Prolog](http://www.swi-prolog.org/) `make/0`, `consult/1` (to load Logtalk source files), the graphical profiler, and the graphical tracer. Recent versions of both Logtalk and SWI-Prolog are required. See the default Logtalk `settings.lgt` file for the necessary settings to use the graphical tracer.
+Logtalk supports [SWI-Prolog](http://www.swi-prolog.org/) `edit/1`, `make/0`, `consult/1`, and `load_files/2` (to load Logtalk source files), the graphical profiler, and the graphical tracer. Recent versions of both Logtalk and SWI-Prolog are required. See the default Logtalk `settings.lgt` file for the necessary settings to use the graphical tracer.
 
 Integration with YAP native profilers
 -------------------------------------
