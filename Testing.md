@@ -7,6 +7,12 @@ Two sets of unit tests are distributed with Logtalk. One in the `tests` subdirec
     $ logtalk_tester -p <back-end Prolog compiler>
     ...
 
+There are also a few unit tests in the `contributions` folder:
+
+    $ cd $LOGTALKUSER/contributions
+    $ logtalk_tester -p <back-end Prolog compiler>
+    ...
+
 To identifiers for the supported back-end Prolog compilers can be listed by typing:
 
     $ logtalk_tester -h
