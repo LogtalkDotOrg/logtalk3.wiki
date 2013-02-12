@@ -34,7 +34,7 @@ Basic help is available from the Logtalk interpreter command-line. See the `help
 Integration with SWI-Prolog native tools
 ----------------------------------------
 
-Logtalk supports [SWI-Prolog](http://www.swi-prolog.org/) `edit/1`, `make/0`, `consult/1`, and `load_files/2` (to load Logtalk source files), the graphical profiler, and the graphical tracer. Recent versions of both Logtalk and SWI-Prolog are required. See the default Logtalk `settings.lgt` file for the necessary settings to use the graphical tracer.
+Logtalk supports [SWI-Prolog](http://www.swi-prolog.org/) `edit/1`, `make/0`, `consult/1`, and `load_files/2` (to load Logtalk source files), the graphical profiler, and the graphical tracer. Recent versions of both Logtalk and SWI-Prolog are required. See the `settings-sample.lgt` file for the necessary settings to use the graphical tracer.
 
 Integration with YAP native profilers
 -------------------------------------
