@@ -1,0 +1,1 @@
+The following gist shows how to configure Logtalk, running with SWI-Prolog or YAP as the backend compiler, to use JPL: [https://gist.github.com/sergio-castro/5141949](https://gist.github.com/sergio-castro/5141949)
