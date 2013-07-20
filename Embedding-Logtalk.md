@@ -37,6 +37,6 @@ When our application is made of a large number of Logtalk source files, it's eas
 
     cat $(ls -t $HOME/collect_app_files/*.pl) > app_resources.pl
 
-But for the Logtalk own files you cannot use the same trick as the order (show above is important). Not a problem as there are only seven files to concatenate into, say, a `logtalk_resources.pl` file. Now we just need an intermediate step before generating the `.qlf` file:
+But for the Logtalk own files you cannot use the same trick as the order (show above) is important. Not a problem as there are only seven files to concatenate into, say, a `logtalk_resources.pl` file. Now we just need an intermediate step before generating the `.qlf` file:
 
     cat logtalk_resources.pl app_resources.pl > resources.pl
