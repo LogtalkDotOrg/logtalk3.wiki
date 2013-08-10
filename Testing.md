@@ -1,4 +1,4 @@
-Two sets of unit tests are distributed with Logtalk. One in the `tests` subdirectory and another in the `examples` subdirectory. you can run both sets in a POSIX system by typing:
+Two sets of unit tests are distributed with Logtalk. One in the `tests` subdirectory and another in the `examples` subdirectory. You can run both sets in a POSIX system by typing:
 
     $ cd $LOGTALKUSER/tests
     $ logtalk_tester -p <back-end Prolog compiler>
