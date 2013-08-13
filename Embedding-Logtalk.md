@@ -18,7 +18,7 @@ Now that we have all the necessary files in one place, its a good idea to take a
     $ cd $HOME/collect
     $ gplc -o logtalk gnu.pl paths.pl core_messages.pl expanding.pl monitoring.pl forwarding.pl core.pl
 
-The created `logtalk` executable can now be moved to a suitable place or distributed to its users. Note that the executable will still look by default for a `settings.lgt` file in the startup directory and in the `$LOGTALKUSER` directory.
+The created `logtalk` executable can now be moved to a suitable place or distributed to its users. Note that the executable will still look by default for a `settings.lgt` file in the startup directory and in the `$LOGTALKUSER` directory. If necessary, you can turn off loading of settings files by editing the adapter file and changing the value of the `settings` flag to `deny`.
 
 ## Embedding a Logtalk application
 
@@ -35,6 +35,7 @@ Turning off the `source_data` flag minimizes the size of the generated code (ass
 
 When our application is made of a large number of Logtalk source files, it's easier to use a separate scratch directory for the application files so that they can be concatenated in a single step without forcing us to enumerate all files. For example, on a POSIX system and assuming a `$HOME/collect_app_files` scratch directory, we could type:
 
+    rm $HOME/collect_app_files/loader.pl
     cat $(ls -t $HOME/collect_app_files/*.pl) > app_resources.pl
 
 But for the Logtalk own files you cannot use the same trick as the order (show above) is important. Not a problem as there are only seven files to concatenate into, say, a `logtalk_resources.pl` file. Now we just need an intermediate step before generating the `.qlf` file:
