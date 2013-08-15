@@ -20,4 +20,4 @@ To identifiers for the supported back-end Prolog compilers can be listed by typi
  
 Note that, when running the unit tests using stable Logtalk releases, failed tests usually result from bugs in the backend Prolog compilers or from their lack of compliance with official and de facto standards. These issues can only be fixed by the developers of those Prolog compilers.
 
-Support for running the unit tests on Windows is forthcoming.
+Support for automating running the unit tests on Windows is forthcoming.
