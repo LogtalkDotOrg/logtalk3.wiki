@@ -18,7 +18,7 @@ Now that we have all the necessary files in one place, its a good idea to take a
     $ cd $HOME/collect
     $ gplc -o logtalk gnu.pl paths.pl core_messages.pl expanding.pl monitoring.pl forwarding.pl core.pl
 
-The created `logtalk` executable can now be moved to a suitable place or distributed to its users. Note that the executable will still look by default for a `settings.lgt` file in the startup directory and in the `$LOGTALKUSER` directory. If necessary, you can turn off loading of settings files by editing the adapter file and changing the value of the `settings` read-only flag to `deny`.
+The created `logtalk` executable can now be moved to a suitable place or distributed to its users. Note that the executable will still look by default for a `settings.lgt` file in the startup directory and in the `$LOGTALKUSER` directory. If necessary, you can turn off loading of settings files by editing the adapter file and changing the value of the `settings_file` read-only flag to `deny` (Alpha 22 or later version required).
 
 ## Embedding a Logtalk application
 
