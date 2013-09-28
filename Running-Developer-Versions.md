@@ -16,6 +16,8 @@ A `lgt3git` directory will be created on your home directory containing a local 
     $ cd ~/lgt3git
     $ git pull
 
+In alternative, use one of several available GUI front-ends to `git`.
+
 Installing Logtalk
 ------------------
 
