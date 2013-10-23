@@ -1,6 +1,3 @@
-Running Logtalk developer versions
-==================================
-
 Follow these steps to run a Logtalk developer version:
 
 Checking out the latest Logtalk development version
