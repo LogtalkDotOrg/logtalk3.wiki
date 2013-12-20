@@ -16,10 +16,10 @@ Logtalk documenting tool
 
 Logtalk includes a source documenting tool, `lgtdoc`, which uses reflection to extract and output to XML files documenting information about compiled source files. The tool includes ready to use scripts and stylesheets to convert the generated XML documenting files to e.g. (X)HTML and PDF.
 
-Logtalk entity diagram tool
----------------------------
+Logtalk file and entity diagram tools
+-------------------------------------
 
-Logtalk includes an entity diagram tool that can generate [.dot files](http://en.wikipedia.org/wiki/DOT_language) with diagrams for all entities on a source file or all entities on a library of source files. The `.dot` files can easily be converted into several formats such as PDF and PS. See the `diagrams` tool in the current Logtalk distribution for details.
+Logtalk includes file and entity diagram tools that can generate [.dot files](http://en.wikipedia.org/wiki/DOT_language), which can easily be converted into several formats such as PDF and PS. The file diagram tool helps tracking file loading dependencies. The entity diagram tool can generate diagrams for all entities on a source file or all entities on a library of source files, showing inheritance and predicate cross-referencing relations. See the `diagrams` tool in the current Logtalk distribution for details.
 
 Logtalk unit testing tool
 -------------------------
