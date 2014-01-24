@@ -68,6 +68,6 @@ The `install.sh` shell script accepts an optional prefix and thus can also be us
 Logtalk development versions are identified by the name that will be used once they become the next stable version. Thus, simply use the `logtalk_version_select` command to switch between versions. For example:
 
     $ logtalk_version_select -l
-    Available versions: lgt2440 lgt2441 lgt3000
-    $ sudo logtalk_version_select lgt3000
-    Switched to version: lgt3000
+    Available versions: lgt2440 lgt2441 lgt3000a32 lgt3000a33
+    $ sudo logtalk_version_select lgt3000a33
+    Switched to version: lgt3000a33
