@@ -4,32 +4,48 @@ Developer Tools
 Text editing and code publishing support
 ----------------------------------------
 
-Logtalk includes support for several text editors (providing text editing services such as syntax highlight, code completion, code folding, templates, and snippets) and syntax highlighters (used for publishing source code on e.g Trac, Wikis, and web pages).
+Logtalk includes support for several text editors (providing text editing services such as syntax highlight, code completion, code folding, templates, and snippets) and syntax highlighters (used for publishing source code on e.g Trac, Wikis, and web pages):
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding](https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding)
 
 Logtalk debugger
 ----------------
 
-Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *Procedure Box model* found on most Prolog compilers. 
+Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *Procedure Box model* found on most Prolog compilers:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger)
 
 Logtalk documenting tool
 ------------------------
 
-Logtalk includes a source documenting tool, `lgtdoc`, which uses reflection to extract and output to XML files documenting information about compiled source files. The tool includes ready to use scripts and stylesheets to convert the generated XML documenting files to e.g. (X)HTML and PDF.
+Logtalk includes a source documenting tool, `lgtdoc`, which uses reflection to extract and output to XML files documenting information about compiled source files:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtdoc](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtdoc)
+
+The tool includes ready to use scripts and stylesheets to convert the generated XML documenting files to e.g. (X)HTML and PDF.
 
 Logtalk diagram tools
 ---------------------
 
-Logtalk includes diagram tools that can generate [.dot files](http://en.wikipedia.org/wiki/DOT_language), which can easily be converted into several formats such as PDF and PS. The file diagram tool helps tracking file loading dependencies. The entity diagram tool can generate diagrams for all entities on a source file or all entities on a library of source files, showing entity relations such as inheritance and usage information. The predicate call diagram generates call graphs with detailed predicate cross-referencing information. See the `diagrams` tool in the current Logtalk distribution for details.
+Logtalk includes diagram tools that can generate [.dot files](http://en.wikipedia.org/wiki/DOT_language), which can easily be converted into several formats such as PDF and PS:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams)
+
+The file diagram tool helps tracking file loading dependencies. The entity diagram tool can generate diagrams for all entities on a source file or all entities on a library of source files, showing entity relations such as inheritance and usage information. The predicate call diagram generates call graphs with detailed predicate cross-referencing information. See the `diagrams` tool in the current Logtalk distribution for details.
 
 Logtalk unit testing tool
 -------------------------
 
-Logtalk includes a unit test tool, `lgtunit`, which supports several dialects for writing unit tests with optional code coverage analysis.
+Logtalk includes a unit test tool, `lgtunit`, which supports several dialects for writing unit tests with optional code coverage analysis:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit)
 
 Logtalk on-line help
 --------------------
 
-Basic help is available from the Logtalk interpreter command-line. See the `help` tool in the current Logtalk distribution for details.
+Basic help is available from the Logtalk interpreter command-line. See the `help` tool in the current Logtalk distribution for details:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/help](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/help)
 
 Integration with SWI-Prolog native tools
 ----------------------------------------
