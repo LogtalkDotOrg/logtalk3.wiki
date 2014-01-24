@@ -1,6 +1,3 @@
-Developer Tools
-===============
-
 Text editing and code publishing support
 ----------------------------------------
 
