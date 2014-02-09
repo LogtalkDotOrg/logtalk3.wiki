@@ -6,7 +6,7 @@ Checking out the latest Logtalk development version
 From the command-line, type the following commands:
 
     $ cd ~
-    $ git clone git://github.com/LogtalkDotOrg/logtalk3.git lgt3git
+    $ git clone https://github.com/LogtalkDotOrg/logtalk3.git lgt3git
 
 A `lgt3git` directory will be created on your home directory containing a local copy of the current Logtalk development version. Later, to update your local copy to the latest development version just type:
 
