@@ -8,7 +8,7 @@ In a POSIX system, you can run the provided unit tests by typing:
     $ cd $LOGTALKUSER/tests
     $ logtalk_tester -p <back-end Prolog compiler>
     ...
-    $ cd $LOGTALKUSER/tools
+    $ cd ../tools
     $ logtalk_tester -p <back-end Prolog compiler>
     ...
     $ cd ../examples
