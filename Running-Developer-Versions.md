@@ -52,6 +52,11 @@ You may run Logtalk by typing the name of the integration script with the `.sh` 
 
 Use the shortcuts available from the `Logtalk` program group in the `Start Menu`.
 
+Customizing Logtalk
+-------------------
+
+See the file `CUSTOMIZE.md` for tips on how to customize Logtalk.
+
 Switching Between Installed Logtalk Versions
 --------------------------------------------
 
