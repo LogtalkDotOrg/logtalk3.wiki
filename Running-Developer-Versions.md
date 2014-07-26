@@ -55,7 +55,7 @@ Use the shortcuts available from the `Logtalk` program group in the `Start Menu`
 Customizing Logtalk
 -------------------
 
-See the file `CUSTOMIZE.md` for tips on how to customize Logtalk.
+See the file [`CUSTOMIZE.md`](https://github.com/LogtalkDotOrg/logtalk3/blob/master/CUSTOMIZE.md) for tips on how to customize Logtalk.
 
 Switching Between Installed Logtalk Versions
 --------------------------------------------
