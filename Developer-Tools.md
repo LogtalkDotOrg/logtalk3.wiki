@@ -8,9 +8,11 @@ Logtalk includes support for several text editors (providing text editing servic
 Logtalk debugger
 ----------------
 
-Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *Procedure Box model* found on most Prolog compilers:
+Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *procedure box model* found on most Prolog compilers:
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger)
+
+This debugger supports not only traditional predicate spy points but also line number spy points and context spy points.
 
 Logtalk documenting tool
 ------------------------
