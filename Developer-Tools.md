@@ -21,7 +21,7 @@ Logtalk includes a source-level `debugger` tool, which implements an enhanced ve
 
 This debugger supports not only traditional predicate spy points but also line number spy points and context spy points:
 
-[https://logtalk.org/manuals/userman/programming.html#debugging](https://logtalk.org/manuals/userman/programming.html#debugging)
+[http://logtalk.org/manuals/userman/programming.html#programming_debugging](http://logtalk.org/manuals/userman/programming.html#programming_debugging)
 
 Logtalk documenting tool
 ------------------------
