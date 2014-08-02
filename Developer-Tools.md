@@ -5,21 +5,30 @@ Logtalk includes support for several text editors (providing text editing servic
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding](https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding)
 
+Logtalk assertions tool
+-----------------------
+
+This tool provides two meta-predicates, `assertion/1-2`, which allows using of assertions on your source code. Several usage scenarios are described in the tool documentation:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/assertions/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/assertions/NOTES.md)
+
 Logtalk debugger
 ----------------
 
 Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *procedure box model* found on most Prolog compilers:
 
-[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger)
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger/NOTES.md)
 
-This debugger supports not only traditional predicate spy points but also line number spy points and context spy points.
+This debugger supports not only traditional predicate spy points but also line number spy points and context spy points:
+
+[https://logtalk.org/manuals/userman/programming.html#debugging](https://logtalk.org/manuals/userman/programming.html#debugging)
 
 Logtalk documenting tool
 ------------------------
 
 Logtalk includes a source documenting tool, `lgtdoc`, which uses reflection to extract and output to XML files documenting information about compiled source files:
 
-[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtdoc](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtdoc)
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtdoc/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtdoc/NOTES.md)
 
 The tool includes ready to use scripts and stylesheets to convert the generated XML documenting files to e.g. (X)HTML and PDF.
 
@@ -28,7 +37,7 @@ Logtalk diagram tools
 
 Logtalk includes diagram tools that can generate [.dot files](http://en.wikipedia.org/wiki/DOT_language), which can easily be converted into several formats such as SVG and PDF:
 
-[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams)
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams/NOTES.md)
 
 The file diagram tool helps tracking file loading dependencies. The entity diagram tool can generate diagrams for all entities on a source file or all entities on a library of source files, showing entity relations such as inheritance and usage information. The predicate call diagram generates call graphs with detailed predicate cross-referencing information. See the `diagrams` tool in the current Logtalk distribution for details.
 
@@ -39,7 +48,7 @@ Logtalk unit testing tool
 
 Logtalk includes a unit test tool, `lgtunit`, which supports several dialects for writing unit tests with optional full code coverage analysis:
 
-[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit)
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md)
 
 Logtalk on-line help
 --------------------
