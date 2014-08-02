@@ -55,7 +55,7 @@ Logtalk on-line help
 
 Basic help is available from the Logtalk interpreter command-line. See the `help` tool in the current Logtalk distribution for details:
 
-[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/help](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/help)
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/help/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/help/NOTES.md)
 
 Integration with SWI-Prolog native tools
 ----------------------------------------
