@@ -23,6 +23,16 @@ This debugger supports not only traditional predicate spy points but also line n
 
 [http://logtalk.org/manuals/userman/programming.html#programming_debugging](http://logtalk.org/manuals/userman/programming.html#programming_debugging)
 
+Logtalk port profiler
+---------------------
+
+Logtalk includes a predicate execution box model port profiler tool, `ports`, which counts and reports the
+number of times each port is traversed during the execution of queries:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/ports/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/ports/NOTES.md)
+
+This tool can be used for performance analysis, helping to detect e.g. unwanted non-determinism and predicate calls that always fail.
+
 Logtalk documenting tool
 ------------------------
 
