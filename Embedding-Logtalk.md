@@ -18,9 +18,9 @@ Assuming, for example, that you're using a POSIX system and GNU Prolog as the ba
 Now that we have all the necessary files in one place, its a good idea to take a look to the files in the `integration` directory for the chosen backend Prolog compiler and check if some changes to the core files are advised. For example, in the case of GNU Prolog, we can edit the `$HOME/collect/core.pl` file and add the line `:- built_in.` to the top to give all the predicates implementing the Logtalk compiler and runtime `built-in` status. After this step, the details to embed the collected Prolog files that implement Logtalk depend on the backend Prolog compiler. Continuing to use GNU Prolog for our tutorial, we can generate a new top-level executable file by typing:
 
     $ cd $HOME/collect
-    $ gplc -o logtalk gnu.pl paths.pl expanding.pl monitoring.pl forwarding.pl user.pl logtalk.pl core_messages.pl core.pl
+    $ gplc -o logtalk gnu.pl paths.pl expanding_lgt.pl monitoring_lgt.pl forwarding_lgt.pl user_lgt.pl logtalk_lgt.pl core_messages_lgt.pl core.pl
 
-The created `logtalk` executable can now be moved to a suitable place or distributed to its users. Note that the executable will still look by default for a `settings.lgt` file in the startup directory and in the `$LOGTALKUSER` directory. If necessary, you can turn off loading of settings files by editing the adapter file and changing the value of the `settings_file` read-only flag to `deny` (Logtalk 3.00.0 Alpha 22 or later version required).
+The created `logtalk` executable can now be moved to a suitable place or distributed to its users. Note that the executable will still look by default for a `settings.lgt` file in the startup directory and in the `$LOGTALKUSER` directory. If necessary, you can turn off loading of settings files by editing the adapter file and changing the value of the `settings_file` read-only flag to `deny`.
 
 ## Embedding a Logtalk application
 
