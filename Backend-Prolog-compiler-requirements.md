@@ -12,6 +12,7 @@ In addition, Logtalk requires basic access to the operating-system (either as Pr
 * conversion between Prolog paths and operating-systems paths (if necessary)
 * file and directory existence testing
 * file modification time
+* file deleting
 * current directory and changing current directory
 * directory creation
 * current date and time 
