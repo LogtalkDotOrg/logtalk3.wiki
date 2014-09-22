@@ -1,0 +1,20 @@
+Logtalk requires a backend Prolog compiler that supports both official and de facto Prolog standards. This means, support for the ISO Prolog Core standard plus the following the facto standard predicates:
+
+* `predicate_property/2` (not user-definable in Prolog)
+* `setup_call_cleanup/3` (not user-definable in Prolog)
+* `between/3`
+* `numbervars/3`
+* `format/2-3`
+
+In addition, Logtalk requires basic access to the operating-system (either as Prolog built-in predicates or as library predicates) including:
+
+* conversion between relative and absolute paths
+* conversion between Prolog paths and operating-systems paths (if necessary)
+* file and directory existence testing
+* file modification times
+* current directory and changing current directory
+* directory creation
+* current date and time 
+* access to environment variables
+
+Convenient features include the de facto standard `dialect` and `version_data` flags and access via `read_term/3` or `stream_property/2` to a read term position (line numbers).
