@@ -18,4 +18,4 @@ In addition, Logtalk requires basic access to the operating-system (either as Pr
 * current date and time 
 * accessing environment variable values
 
-Convenient features include the de facto standard `dialect` and `version_data` flags and access via `read_term/3` or `stream_property/2` to a read term position (line numbers).
+Convenient features include the de facto standard `dialect` and `version_data` flags, the `findall/4` predicate, and access via `read_term/3` or `stream_property/2` to a read term position (line numbers).
