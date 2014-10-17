@@ -29,6 +29,17 @@ Logtalk source code can be compiled in three different modes: _optimal_, _normal
 
 Note that, when running the unit tests using stable Logtalk releases, failed tests usually result from bugs in the backend Prolog compilers or from their lack of compliance with official and de facto standards. The most common issue is non-standard exception handling. These issues can only be fixed by the developers of those Prolog compilers.
 
+Testing backend Prolog compilers for standards conformance
+----------------------------------------------------------
+
+Starting with Logtalk 3.00.0-rc4, a set of unit tests for testing backend Prolog compilers for standards conformance is also provided. These tests are taken from the official ISO Prolog Core standard. You can run them by typing:
+
+    $ cd $LOGTALKUSER/tests/prolog
+    $ logtalk_tester -p <back-end Prolog compiler>
+    ...
+
+Running these tests is advisable when developing portable Logtalk applications to ensure that all targeted backend Prolog compilers work as expected.
+
 Automating running unit tests on Windows systems
 ------------------------------------------------
 
