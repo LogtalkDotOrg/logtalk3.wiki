@@ -1,6 +1,6 @@
 Several sets of unit tests are distributed with Logtalk. These include the tests in the `tests`, `tools`, `examples`, and `contributions` subdirectories. You can run these unit tests or your own unit tests by using the provided `scripts/logtalk_tester.sh` shell script.
 
-For information about the unit test framework, see [https://github.com/LogtalkDotOrg/logtalk3/blob/master/tools/lgtunit/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/blob/master/tools/lgtunit/NOTES.md).
+For information about the unit test framework, see its [documentation](https://github.com/LogtalkDotOrg/logtalk3/blob/master/tools/lgtunit/NOTES.md).
 
 Automating running unit tests on POSIX systems
 ----------------------------------------------
@@ -40,7 +40,7 @@ Starting with Logtalk 3.00.0-rc4, a set of unit tests for testing backend Prolog
     $ logtalk_tester -p <back-end Prolog compiler>
     ...
 
-Running these tests is advisable when developing portable Logtalk applications to ensure that all targeted backend Prolog compilers work as expected. For more details about these tests see [https://github.com/LogtalkDotOrg/logtalk3/blob/master/tests/prolog/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/blob/master/tests/prolog/NOTES.md)
+Running these tests is advisable when developing portable Logtalk applications to ensure that all targeted backend Prolog compilers work as expected. For more details about these tests see their [documentation](https://github.com/LogtalkDotOrg/logtalk3/blob/master/tests/prolog/NOTES.md)
 
 Automating running unit tests on Windows systems
 ------------------------------------------------
