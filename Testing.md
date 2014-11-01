@@ -1,6 +1,6 @@
 Several sets of unit tests are distributed with Logtalk. These include the tests in the `tests`, `tools`, `examples`, and `contributions` subdirectories. You can run these unit tests or your own unit tests by using the provided `scripts/logtalk_tester.sh` shell script.
 
-For details about the unit test framework, see [https://github.com/LogtalkDotOrg/logtalk3/blob/master/tools/lgtunit/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/blob/master/tools/lgtunit/NOTES.md).
+For information about the unit test framework, see [https://github.com/LogtalkDotOrg/logtalk3/blob/master/tools/lgtunit/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/blob/master/tools/lgtunit/NOTES.md).
 
 Automating running unit tests on POSIX systems
 ----------------------------------------------
