@@ -45,4 +45,11 @@ Running these tests is advisable when developing portable Logtalk applications t
 Automating running unit tests on Windows systems
 ------------------------------------------------
 
-The `logtalk_tester.sh` script can also be used on Windows operating-systems by installing [Git for Windows](http://msysgit.github.io), which includes a bash shell implementation. After installation, you can start the bash shell by selecting `Git Bash` from the context menu. You will also need to add the `$LOGTALKHOME/scripts` and `$LOGTALKHOME/integration` directories plus the backend Prolog compiler executable directories to the system path environment variable. When calling the scripts, you may need to use the `.sh` extension (e.g. use `yaplgt.sh` instead of simply `yaplgt`).
+The `logtalk_tester.sh` script can also be used on Windows operating-systems by installing [Git for Windows](http://msysgit.github.io), which includes a bash shell implementation. After installation, you can start the bash shell by selecting `Git Bash` from the context menu. You will also need to add the `$LOGTALKHOME/scripts` and `$LOGTALKHOME/integration` directories plus the backend Prolog compiler executable directories to the system path environment variable. For example, assuming that you will be using YAP as backend Prolog compiler, the contents of your `~/.profile` file would contain something like:
+
+    # YAP
+    export PATH="/C/Program Files/Yap64/bin":$PATH
+    # Logtalk
+    export PATH="$LOGTALKHOME/scripts":"$LOGTALKHOME/integration":$PATH
+
+When calling the scripts, you may need to use the `.sh` extension (e.g. use `yaplgt.sh` instead of simply `yaplgt`).
