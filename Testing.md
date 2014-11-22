@@ -27,9 +27,9 @@ To identifiers for the supported back-end Prolog compilers can be listed by typi
     $ logtalk_tester -h
     ...
  
-Logtalk source code can be compiled in three different modes: _optimal_, _normal_, and _debug_. The `logtalk_tester` accepts an option, `-m`, to set the mode to be used to run the unit tests. Be aware, however, that running the unit tests in debug mode can take considerably more time compared with the other two modes. Also, running the tests in optimal mode may flag errors not reported when running in normal mode due to e.g. the more extended use of static binding.
+Logtalk source code can be compiled in three different modes: _optimal_, _normal_, and _debug_. The `logtalk_tester` accepts an option, `-m`, to set the mode to be used to run the unit tests. Be aware, however, that running the unit tests in debug mode will be slower compared with the other two modes. Also, running the tests in optimal mode may flag errors not reported when running in normal mode due to e.g. the more extended use of static binding.
 
-Note that, when running the unit tests using stable Logtalk releases, failed tests usually result from bugs in the backend Prolog compilers or from their lack of compliance with official and de facto standards. The most common issue is non-standard exception handling. These issues can only be fixed by the developers of those Prolog compilers.
+Note that, when running the unit tests using stable Logtalk releases, failed tests usually result from bugs in the backend Prolog compilers or from their lack of compliance with official and de facto standards. The most common issues are non-standard exception handling and syntax errors due to parser bugs. These issues can only be fixed by the developers of those Prolog compilers.
 
 Testing backend Prolog compilers for standards conformance
 ----------------------------------------------------------
