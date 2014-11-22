@@ -39,7 +39,7 @@ If your `lgt3git` directory is not in your home directory, adjust the paths abov
 
 * Windows installation
 
-Checkout the Logtalk development version into the directory `C:\lgt3git`. Install [Inno Setup 5.1.11](http://www.jrsoftware.org/isinfo.php) (or a later version) and open the `C:\lgt3git\scripts\windows\logtalk.iss` file. Rebuild the Windows GUI installer and run it to install the Logtalk development version.
+Checkout the Logtalk development version into the directory `C:\lgt3git`. Install [Inno Setup Unicode 5.3.0](http://www.jrsoftware.org/isinfo.php) (or a later version) and open the `C:\lgt3git\scripts\windows\logtalk.iss` file. Rebuild the Windows GUI installer and run it to install the Logtalk development version.
 
 Running Logtalk
 ---------------
