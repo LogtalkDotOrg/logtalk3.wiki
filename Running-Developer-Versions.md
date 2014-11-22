@@ -50,7 +50,7 @@ You may run Logtalk by typing the name of the integration script with the `.sh` 
 
 * Windows systems
 
-Use the shortcuts available from the `Logtalk` program group in the `Start Menu`.
+Use the shortcuts available from the `Logtalk` program group in the `Start Menu`. Note that, depending on the chosen backend Prolog compiler, the first run of some shortcuts may need to be run as administrator.
 
 Customizing Logtalk
 -------------------
