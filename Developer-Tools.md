@@ -60,6 +60,8 @@ Logtalk includes a unit test tool, `lgtunit`, which supports several dialects fo
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md)
 
+Other highlights include support for determinism tests and for testing input/output predicates.
+
 Logtalk on-line help
 --------------------
 
