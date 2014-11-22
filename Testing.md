@@ -7,10 +7,10 @@ Automating running unit tests on POSIX systems
 
 In a POSIX system, you can run the provided unit tests by typing:
 
-    $ cd $LOGTALKUSER/tests
+    $ cd $LOGTALKUSER/tests/logtalk
     $ logtalk_tester -p <back-end Prolog compiler>
     ...
-    $ cd ../tools
+    $ cd ../../tools
     $ logtalk_tester -p <back-end Prolog compiler>
     ...
     $ cd ../examples
@@ -52,4 +52,4 @@ The `logtalk_tester.sh` script can also be used on Windows operating-systems by 
     # Logtalk
     export PATH="$LOGTALKHOME/scripts":"$LOGTALKHOME/integration":$PATH
 
-When calling the scripts, you may need to use the `.sh` extension (e.g. use `yaplgt.sh` instead of simply `yaplgt`).
+When calling the scripts, you will need to use the `.sh` extension (e.g. use `yaplgt.sh` instead of simply `yaplgt`).
