@@ -9,7 +9,7 @@ Follow the instructions on the [Running Developer Versions](wiki/Running-Develop
 
 For reporting bugs, submitting contributions, and making enhancements requests you may use the [Issues](https://github.com/LogtalkDotOrg/logtalk3/issues) link above. But please check first for duplicates.
 
-Logtalk is distributed with two sets of unit tests, which you may want to [run](wiki/Testing) using your chosen back-end Prolog compiler. Note that lack of compliance with both official and de facto Prolog standards may result in failed unit tests. These issues usually can only be fixed by the Prolog implementers.
+Logtalk is distributed with several sets of unit tests, which you may want to [run](wiki/Testing) using your chosen back-end Prolog compiler. Note that lack of compliance with both official and de facto Prolog standards may result in failed unit tests. These issues usually can only be fixed by the Prolog implementers.
 
 Code contributions are most welcome and should follow whenever possible the Logtalk [Coding Guidelines](wiki/Coding-Guidelines).
 
@@ -19,6 +19,7 @@ Other useful resources
 ----------------------
 
 * [Logtalk Compatibility](http://logtalk.org/compatibility.html)
+* [Logtalk Downloads](http://logtalk.org/download.html)
 * [Logtalk Documentation](http://logtalk.org/documentation.html)
 
 For a complete list of local wiki pages, see the [Pages](https://github.com/LogtalkDotOrg/logtalk3/wiki/_pages) link above.
