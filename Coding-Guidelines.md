@@ -95,4 +95,4 @@ Use descriptive variable names in CamelCase notation. In the case of singleton v
 Sequences
 ---------
 
-Arguments that represent a sequence of ''states'', e.g. successive values of an accumulator, should be represented using variables named `S0`, `S1`, ..., `S`, with `S` replaced by an adequate argument name.
+Arguments that represent a sequence of "states", e.g. successive values of an accumulator, should be represented using variables named `S0`, `S1`, ..., `S`, with `S` replaced by an adequate argument name.
