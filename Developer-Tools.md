@@ -40,7 +40,7 @@ Logtalk includes a source documenting tool, `lgtdoc`, which uses reflection to e
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtdoc/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtdoc/NOTES.md)
 
-The tool includes ready to use scripts and stylesheets to convert the generated XML documenting files to e.g. (X)HTML and PDF.
+The tool includes ready to use scripts and stylesheets to convert the generated XML documenting files to e.g. Markdown, (X)HTML, and PDF.
 
 Logtalk diagram tools
 ---------------------
