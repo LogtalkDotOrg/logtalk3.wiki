@@ -9,7 +9,7 @@ Logtalk requires a backend Prolog compiler that supports both official and de fa
 In addition, Logtalk requires basic access to the operating-system (either as Prolog built-in predicates or as library predicates) including:
 
 * expanding a relative path into an absolute path
-* conversion between Prolog paths and operating-systems paths (if necessary)
+* converting between Prolog paths and operating-systems paths (if necessary)
 * file and directory existence testing
 * file modification time
 * file deleting
