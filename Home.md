@@ -7,7 +7,7 @@ Starting points
 
 Follow the instructions on the [Running Developer Versions](wiki/Running-Developer-Versions) page for downloading, installing, and running Logtalk developer versions. To follow up on the Logtalk development, subscribe to the [commits RSS feed](https://github.com/LogtalkDotOrg/logtalk3/commits/master.atom).
 
-For reporting bugs, submitting contributions, and making enhancements requests you may use the [Issues](https://github.com/LogtalkDotOrg/logtalk3/issues) link above. But please check first for duplicates.
+For reporting bugs, submitting contributions, and making enhancements requests you may use the [Issues](https://github.com/LogtalkDotOrg/logtalk3/issues) link on the right. But please check first for duplicates.
 
 Logtalk is distributed with several sets of unit tests, which you may want to [run](wiki/Testing) using your chosen back-end Prolog compiler. Note that lack of compliance with both official and de facto Prolog standards may result in failed unit tests. These issues usually can only be fixed by the Prolog implementers.
 
