@@ -111,4 +111,4 @@ Notes: if you're using a recent SWI-Prolog development version you may use the `
 
 Notes: full paths should be used; no quotes should be used.
 
-Logtalk 2.43.0 or a later version with the `source_data` compiler flag turned `on` is necessary for using PDT. Currently supported PDT features include consulting Logtalk source files, the source file outline (which requires the source code to be consulted first), and selecting a goal and searching for all declarations and definitions (you must select the whole goal and control-click on the selection).
+Compiling Logtalk source files with the `source_data` flag turned `on` is necessary for using PDT. Currently supported PDT features include consulting Logtalk source files, the source file outline (which requires the source code to be consulted first), and selecting a goal and searching for all declarations and definitions (you must select the whole goal and control-click on the selection).
