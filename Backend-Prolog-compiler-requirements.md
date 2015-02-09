@@ -6,6 +6,8 @@ Logtalk requires a backend Prolog compiler that supports both official and de fa
 * `numbervars/3`
 * `format/2-3`
 
+The `setup_call_cleanup/3` predicate is only required for systems providing a compatible threads implementation and for support of some tools features that require checking query determinism. In the second case, it can be replaced by the `call_cleanup/2` predicate.
+
 In addition, Logtalk requires basic access to the operating-system (either as Prolog built-in predicates or as library predicates) including:
 
 * expanding a relative path into an absolute path
