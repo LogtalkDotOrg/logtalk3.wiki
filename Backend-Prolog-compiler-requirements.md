@@ -1,4 +1,4 @@
-Logtalk requires a backend Prolog compiler that supports both official and de facto Prolog standards. This means, support for the ISO Prolog Core standard plus the following the facto standard predicates:
+Logtalk requires a backend Prolog compiler that supports both official and de facto Prolog standards. This means, support for the ISO Prolog Core standard plus the following de facto standard predicates:
 
 * `predicate_property/2` (not user-definable in Prolog)
 * `setup_call_cleanup/3` (not user-definable in Prolog)
