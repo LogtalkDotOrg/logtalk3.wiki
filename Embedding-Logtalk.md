@@ -20,7 +20,7 @@ Now that we have all the necessary files in one place, its a good idea to take a
     $ cd $HOME/collect
     $ gplc -o logtalk gnu.pl paths.pl expanding_lgt.pl monitoring_lgt.pl forwarding_lgt.pl user_lgt.pl logtalk_lgt.pl core_messages_lgt.pl core.pl
 
-The created `logtalk` executable can now be moved to a suitable place or distributed to its users. Note that the executable will still look by default for a `settings.lgt` file in the `$LOGTALK_STARTUP_DIRECTORY` directory (or the startup directory when the `LOGTALK_STARTUP_DIRECTORY` is not available) and in the `$LOGTALKUSER` directory. If necessary, you can turn off loading of settings files by editing the adapter file and changing the value of the `settings_file` read-only flag to `deny`.
+The created `logtalk` executable can now be moved to a suitable place or distributed to its users. Note that the executable will still look by default for a `settings.lgt` file in the `$LOGTALK_STARTUP_DIRECTORY` directory (or the startup directory as returned by the Prolog system when the `LOGTALK_STARTUP_DIRECTORY` is not available) and in the `$LOGTALKUSER` directory. If necessary, you can turn off loading of settings files by editing the adapter file and changing the value of the `settings_file` read-only flag to `deny`.
 
 ## Embedding a Logtalk application
 
