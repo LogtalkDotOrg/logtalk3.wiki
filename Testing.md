@@ -40,7 +40,7 @@ Starting with Logtalk 3.00.0-rc4, a set of unit tests for testing backend Prolog
     $ logtalk_tester -p <back-end Prolog compiler>
     ...
 
-Running these tests is advisable when developing portable Logtalk applications to ensure that all targeted backend Prolog compilers work as expected. For more details about these tests see their [documentation](https://github.com/LogtalkDotOrg/logtalk3/blob/master/tests/prolog/NOTES.md)
+Running these tests is advisable when developing portable Logtalk applications to ensure that all targeted backend Prolog compilers work as expected and that relevant differences between systems are accounted for. For more details about these tests see their [documentation](https://github.com/LogtalkDotOrg/logtalk3/blob/master/tests/prolog/NOTES.md)
 
 Automating running unit tests on Windows systems
 ------------------------------------------------
