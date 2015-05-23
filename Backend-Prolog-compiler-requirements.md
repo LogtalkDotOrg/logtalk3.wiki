@@ -15,7 +15,7 @@ In addition, Logtalk requires basic access to the operating-system (either as Pr
 * file and directory existence testing
 * file modification time
 * file deleting
-* current directory and changing current directory
+* querying and changing the current working directory
 * directory creation
 * current date and time 
 * accessing environment variable values
