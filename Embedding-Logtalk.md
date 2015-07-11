@@ -49,4 +49,4 @@ But for the Logtalk own files you cannot use the same trick as the order (show a
 
 For embedding details for specific backend Prolog compilers see those compilers documentation and the following notes:
 
-    [https://github.com/LogtalkDotOrg/logtalk3/blob/master/adapters/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/blob/master/adapters/NOTES.md)
+    (https://github.com/LogtalkDotOrg/logtalk3/blob/master/adapters/NOTES.md)[https://github.com/LogtalkDotOrg/logtalk3/blob/master/adapters/NOTES.md]
