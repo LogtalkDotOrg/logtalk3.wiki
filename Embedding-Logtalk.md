@@ -44,3 +44,9 @@ When our application is made of a large number of Logtalk source files, it's eas
 But for the Logtalk own files you cannot use the same trick as the order (show above) is important. Not a problem as there are only seven files to concatenate into, say, a `logtalk_resources.pl` file. Now we just need an intermediate step before generating the `.qlf` file:
 
     cat logtalk_resources.pl app_resources.pl > resources.pl
+
+## More information
+
+For embedding details for specific backend Prolog compilers see those compilers documentation and the following notes:
+
+    https://github.com/LogtalkDotOrg/logtalk3/blob/master/adapters/NOTES.md
