@@ -19,7 +19,7 @@ Other useful resources
 ----------------------
 
 * [Logtalk Compatibility](http://logtalk.org/compatibility.html)
-* [Logtalk Downloads](http://logtalk.org/download.html)
+* [Logtalk Downloads](http://logtalk.org/download.html) (including installers for most operating-systems)
 * [Logtalk Documentation](http://logtalk.org/documentation.html)
 
 For a complete list of local wiki pages, see the [Pages](https://github.com/LogtalkDotOrg/logtalk3/wiki/_pages) link above.
