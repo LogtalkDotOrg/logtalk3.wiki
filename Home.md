@@ -1,6 +1,6 @@
-Welcome to the Logtalk 3.x development wiki! Here you can browse and download the latest stable and development versions, report bugs, submit your contributions, and suggest enhancements.
+Welcome to the Logtalk 3.x development wiki! Here you can browse and download the sources of the latest stable and development versions, report bugs, submit your contributions, and suggest enhancements.
 
-Logtalk is an Open source object-oriented logic programming language. The `logtalk3` git repository is the main Logtalk 3.x development repository. Visit the official [Logtalk website](http://logtalk.org/) for more information.
+Logtalk is an open source object-oriented logic programming language. The `logtalk3` git repository is the main Logtalk 3.x development repository. Visit the official [Logtalk website](http://logtalk.org/) for more information.
 
 Starting points
 ---------------
