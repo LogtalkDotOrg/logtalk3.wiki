@@ -1,0 +1,5 @@
+Starting with version 3.01.0, Logtalk is distributed under the Apache License 2.0. As Logtalk requires a backend Prolog compiler to run, the final license of a Logtalk application depends on the combined result of the Apache License 2.0 and the license of the used backend Prolog compiler.
+
+The following web resource may help in determining the final license of a combination of software using different open source licenses:
+
+[http://www.dwheeler.com/essays/floss-license-slide.html](http://www.dwheeler.com/essays/floss-license-slide.html)
