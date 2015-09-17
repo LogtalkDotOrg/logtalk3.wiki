@@ -69,6 +69,13 @@ Basic help is available from the Logtalk interpreter command-line. See the `help
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/help/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/help/NOTES.md)
 
+Logtalk porting tool
+--------------------
+
+A preliminary porting tool for plain Prolog code is available. See the `wrapper` tool notes for details at:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/wrapper/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/wrapper/NOTES.md)
+
 Integration with SWI-Prolog native tools
 ----------------------------------------
 
