@@ -33,6 +33,16 @@ Goals in clause bodies
 
 As a general rule, write one goal per line. Exceptions are green cuts and goals like `nl` after a write term goal. In this case, write the two goals in the same line. Red cuts should always be written in a separate line.
 
+Complex goals can be more readable, however, using several lines. For example:
+
+    ...
+    setof(
+        Template,
+        (current_predicate(Functor/Arity), functor(Template, Functor, Arity)),
+        Templates
+    ),
+    ...
+
 If-then-else constructs
 -----------------------
 
