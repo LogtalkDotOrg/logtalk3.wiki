@@ -19,12 +19,12 @@ Store your files in a directory with a simple but descriptive name. Avoid using 
 Source file names
 -----------------
 
-Logtalk source files use the `.lgt` file name extension. When a source file contains a single entity, use the entity name for the source file name. For parametric objects, append the number of parameters to the file name. For source files containing multiple entities, use a descriptive name. In this case, the name should be the same as the name of the directory holding your files.
+Logtalk source files use by default the `.lgt` file name extension. You can also use in alternative the `.logtalk` extension. When a source file contains a single entity, use the entity name for the source file name. For parametric objects, append the number of parameters to the file name. For source files containing multiple entities, use a descriptive name. In this case, the name should be the same as the name of the directory holding your files.
 
 Source code layout and indentation
 ----------------------------------
 
-Indent your source file using tabs, not spaces. The recommended setting is a tab width equivalent to four spaces. Use one tab for indenting the code encapsulated inside an entity. Indent  the body of predicates using one tab. *Check that when changing the tab width that your code remains perfectly indented*.
+Indent your source file using tabs, not spaces. Use spaces for alignment that is not related to indenting. The recommended setting is a tab width equivalent to four spaces. Use one tab for indenting the code encapsulated inside an entity. Indent the body of predicates using one tab. *Check that when changing the tab width that your code and comments remains perfectly indented*.
 
 Clauses for the same predicate should be separated by at most one blank line. Closely related predicates (e.g. a predicate followed by its auxiliary predicates) should be separated by one or two blank lines. Clauses of other predicates can be separated by two or three blank lines, depending on code complexity.
 
