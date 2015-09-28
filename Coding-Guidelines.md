@@ -35,7 +35,6 @@ As a general rule, write one goal per line. Exceptions are green cuts and goals 
 
 Complex goals can be more readable, however, using several lines. For example:
 
-```logtalk
     ...
     setof(
         Template,
@@ -43,7 +42,6 @@ Complex goals can be more readable, however, using several lines. For example:
         Templates
     ),
     ...
-```
 
 If-then-else constructs
 -----------------------
