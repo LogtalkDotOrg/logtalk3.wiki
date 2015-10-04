@@ -4,6 +4,4 @@ The following web resource may help in determining the final license of a combin
 
 [http://www.dwheeler.com/essays/floss-license-slide.html](http://www.dwheeler.com/essays/floss-license-slide.html)
 
-
-***
 The license change was kindly sponsored by [Kyndi.com](http://kyndi.com).
