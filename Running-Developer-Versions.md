@@ -60,7 +60,7 @@ See the file [`CUSTOMIZE.md`](https://github.com/LogtalkDotOrg/logtalk3/blob/mas
 Switching Between Installed Logtalk Versions
 --------------------------------------------
 
-If you want to run both stable and development versions of Logtalk on a POSIX system, you may instead keep the default values for the environment variables `LOGTALKHOME` and `LOGTALKUSER` and use the `logtalk_select` command to switch between installed versions. Simply perform a `git clone` of the Logtalk development version and install it by following the steps:
+If you want to run both stable and development versions of Logtalk on a POSIX system, you may instead keep the default values for the environment variables `LOGTALKHOME` and `LOGTALKUSER` and use the `logtalk_version_select` command to switch between installed versions. Simply perform a `git clone` of the Logtalk development version and install it by following the steps:
 
     $ cd lgt3git/scripts
     $ sudo ./install.sh
