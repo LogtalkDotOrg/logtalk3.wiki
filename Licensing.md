@@ -3,3 +3,5 @@ Starting with version 3.01.0, Logtalk is distributed under the [Apache License 2
 The following web resource may help in determining the final license of a combination of software using different open source licenses:
 
 [http://www.dwheeler.com/essays/floss-license-slide.html](http://www.dwheeler.com/essays/floss-license-slide.html)
+
+The license change was kindly sponsored by [Kyndi.com](http://kyndi.com).
