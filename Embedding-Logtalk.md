@@ -29,6 +29,7 @@ To embed not only Logtalk but also a Logtalk application, we also need to collec
     | ?- set_logtalk_flag(source_data, off),
          set_logtalk_flag(optimize, on), 
          set_logtalk_flag(clean, off),
+         set_logtalk_flag(context_switching_calls, deny),
          set_logtalk_flag(scratch_directory, '$HOME/collect'),
          logtalk_load(loader).
 
