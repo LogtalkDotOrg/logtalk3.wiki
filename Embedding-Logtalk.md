@@ -7,7 +7,7 @@ The Logtalk 3 compiler and runtime are implemented using both Prolog and Logtalk
         core(user),
         core(logtalk),
         core(core_messages)],
-        [code_prefix('$'), optimize(on), scratch_directory('$HOME/collect')]).
+        [optimize(on), scratch_directory('$HOME/collect')]).
 
 Assuming, for example, that you're using a POSIX system and GNU Prolog as the backend compiler, we need to copy the adapter and default paths files to the directory where we're collecting all the files (`$HOME/collect` in our example):
 
@@ -15,10 +15,16 @@ Assuming, for example, that you're using a POSIX system and GNU Prolog as the ba
     $ cp $LOGTALKHOME/paths/paths.pl $HOME/collect/paths.pl
     $ cp $LOGTALKHOME/core/core.pl $HOME/collect/core.pl
 
-Now that we have all the necessary files in one place, its a good idea to take a look to the files in the `integration` directory for the chosen backend Prolog compiler and check if some changes to the core files are advised. For example, in the case of GNU Prolog, we can edit the `$HOME/collect/core.pl` file and add the line `:- built_in.` to the top to give all the predicates implementing the Logtalk compiler and runtime `built-in` status. After this step, the details to embed the collected Prolog files that implement Logtalk depend on the backend Prolog compiler. Continuing to use GNU Prolog for our tutorial, we can generate a new top-level executable file by typing (ignore the suspicious predicate warnings about `{}/1`):
+Now that we have all the necessary files in one place, its a good idea to take a look to the files in the `integration` directory for the chosen backend Prolog compiler and check if some changes to the core files are advised. For example, in the case of GNU Prolog, we can edit the `$HOME/collect/core.pl` file and add the line `:- built_in.` to the top to give all the predicates implementing the Logtalk compiler and runtime `built-in` status. After this step, the details to embed the collected Prolog files that implement Logtalk depend on the backend Prolog compiler.
+
+As the `paths.pl` and `core.pl` files contain initialization goals, the order of embedding of the files is not arbitrary. The initialization goals in the `paths.pl` file must be called before the initialization goals in the `core.pl` file. But the order the backend Prolog compiler calls the initialization goals is system dependent.
+
+Continuing to use GNU Prolog for our tutorial, we can generate a new top-level executable file by typing (ignore the suspicious predicate warnings about `{}/1`):
 
     $ cd $HOME/collect
     $ gplc -o logtalk gnu.pl expanding_lgt.pl monitoring_lgt.pl forwarding_lgt.pl user_lgt.pl logtalk_lgt.pl core_messages_lgt.pl core.pl paths.pl
+
+In this case, the `paths.pl` file is listed after the `core.pl` file due to `gplc` oddly collecting all initialization goals in a stack before calling.
 
 The created `logtalk` executable can now be moved to a suitable place or distributed to its users. Note that the executable will still look by default for a `settings.lgt` file in the `$LOGTALK_STARTUP_DIRECTORY` directory (or the startup directory as returned by the Prolog system when the `LOGTALK_STARTUP_DIRECTORY` is not available) and in the `$LOGTALKUSER` directory. If necessary, you can turn off loading of settings files by editing the adapter file and changing the value of the `settings_file` read-only flag to `deny`.
 
