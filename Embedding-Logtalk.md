@@ -22,7 +22,7 @@ As the `paths.pl` and `core.pl` files contain initialization goals, the order of
 Continuing to use GNU Prolog for our tutorial, we can generate a new top-level executable file by typing (ignore the suspicious predicate warnings about `{}/1`):
 
     $ cd $HOME/collect
-    $ gplc -o logtalk gnu.pl expanding_*_lgt.pl monitoring_*_lgt.pl forwarding_*_lgt.pl user_*_lgt.pl logtalk_*_lgt.pl core_messages_*_lgt.pl core.pl paths.pl
+    $ gplc -o logtalk gnu.pl expanding*_lgt.pl monitoring*_lgt.pl forwarding*_lgt.pl user*_lgt.pl logtalk*_lgt.pl core_messages*_lgt.pl core.pl paths.pl
 
 In this case, the `paths.pl` file is listed after the `core.pl` file due to `gplc` oddly collecting all initialization goals in a stack before calling.
 
