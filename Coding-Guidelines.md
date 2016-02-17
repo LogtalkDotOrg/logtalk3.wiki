@@ -14,7 +14,7 @@ Store your files in a directory with a simple but descriptive name. Avoid using 
 
 * A file contain your unit tests, usually named `tests.lgt`.
 
-* A loader file for your tests (which also loads your source files), usually named `tester.lgt`.
+* A loader file for your tests (which also loads your source files), usually named `tester.lgt` (this is the name expected by the testing automation script).
 
 Source file names
 -----------------
