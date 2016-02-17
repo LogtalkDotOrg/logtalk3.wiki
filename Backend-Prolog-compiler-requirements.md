@@ -22,4 +22,4 @@ In addition, Logtalk requires basic access to the operating-system (either as Pr
 
 These operating-system access predicates are used in the Prolog compiler adapter file and in the portable operating-system library.
 
-Convenient features include the de facto standard `dialect` and `version_data` flags, the `findall/4` predicate, and access via `read_term/3` or `stream_property/2` to a read term position (line numbers).
+Convenient features include the de facto standard `dialect` and `version_data` flags, the `findall/4` predicate, access via `read_term/3` or `stream_property/2` to a read term position (line numbers), and a term hash predicate.
