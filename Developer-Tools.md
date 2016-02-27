@@ -54,7 +54,7 @@ Logtalk includes diagram tools that can generate [.dot files](http://en.wikipedi
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams/NOTES.md)
 
-The file diagram tool helps tracking file loading dependencies. The entity diagram tool can generate diagrams for all entities on a source file or all entities on a library of source files, showing entity relations such as inheritance and usage information. The predicate call diagram generates call graphs with detailed predicate cross-referencing information. See the `diagrams` tool in the current Logtalk distribution for details.
+The file diagrams helps tracking file loading and file entity dependencies. The entity diagrams can document all entities on a source file or all entities on a library of source files, showing entity relations such as inheritance and usage information. The predicate call diagrams show call graphs with detailed predicate cross-referencing information. For large applications, there is also support for library loading and library entity dependency diagrams. See the `diagrams` tool in the current Logtalk distribution for details.
 
 This tool can also be used, with some limitations, to generate diagrams for Prolog module applications.
 
