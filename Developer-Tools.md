@@ -65,7 +65,7 @@ Logtalk includes a unit test tool, `lgtunit`, which supports several dialects fo
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md)
 
-Other highlights include support for determinism tests and for testing input/output predicates.
+Other highlights include support for determinism tests and for testing input/output predicates. Support is also provided for writing test result in TAP (Test Anything Protocol) and xUnit XML formats for use with continuous integration servers. 
 
 Logtalk on-line help
 --------------------
