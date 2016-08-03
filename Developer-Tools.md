@@ -61,6 +61,13 @@ The file diagrams helps tracking file loading and file entity dependencies. The 
 
 This tool can also be used, with some limitations, to generate diagrams for Prolog module applications.
 
+Logtalk doclet tool
+-------------------------
+
+A simple tool for automating (re)generating documentation for a project. It allows the specification of the sequence of goals and shell commands required to produce documentation in its final format:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/doclet/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/doclet/NOTES.md)
+
 Logtalk unit testing tool
 -------------------------
 
