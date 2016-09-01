@@ -62,7 +62,7 @@ The file diagrams helps tracking file loading and file entity dependencies. The 
 This tool can also be used, with some limitations, to generate diagrams for Prolog module applications.
 
 Logtalk doclet tool
--------------------------
+-------------------
 
 A simple tool for automating (re)generating documentation for a project. It allows the specification of the sequence of goals and shell commands required to produce documentation in its final format:
 
@@ -75,7 +75,7 @@ Logtalk includes a unit test tool, `lgtunit`, which supports several dialects fo
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md)
 
-Other highlights include support for testing automation, test set timeout options, determinism tests, and testing of input/output predicates. Support is also provided for writing test results in TAP (Test Anything Protocol) and xUnit XML formats for use with continuous integration servers. 
+Other highlights include support for testing automation, test set timeout options, determinism tests, testing of input/output predicates, and QuickCheck. Support is also provided for writing test results in TAP (Test Anything Protocol) and xUnit XML formats for use with continuous integration servers. 
 
 Logtalk on-line help
 --------------------
