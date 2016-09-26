@@ -19,7 +19,7 @@ Store your files in a directory with a simple but descriptive name. Avoid using 
 Source file names
 -----------------
 
-Logtalk source files use by default the `.lgt` file name extension. You can also use in alternative the `.logtalk` extension. When a source file contains a single entity, use the entity name for the source file name. For parametric objects and parametric categories, append the number of parameters to the file name. For source files containing multiple entities, use a descriptive name. In this case, the name should be the same as the name of the directory holding your files.
+Logtalk source files use by default the `.lgt` file name extension. You can also use in alternative the `.logtalk` extension. When a source file contains a single entity, use the entity name for the source file name. For parametric objects and parametric categories, append the number of parameters to the file name. For source files containing multiple entities, use a descriptive name. In this case, the name is often the same as the name of the directory holding your files.
 
 Source code layout and indentation
 ----------------------------------
