@@ -35,8 +35,7 @@ Use comments for information that is not obvious from the code. Write "inline" c
 
     ...,
     goal1,
-    % comment about the consequences of the previous goal
-    % or about the next goal
+    % comment about the previous goal or about the next goal
     goal2,
     % ...
     ....
