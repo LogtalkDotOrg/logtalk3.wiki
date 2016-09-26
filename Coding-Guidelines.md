@@ -51,6 +51,18 @@ Note the parenthesis alignment. Another example of this alignment is found in `i
         ...
     )).
 
+Disjunctions
+------------
+
+Disjunctions should always be wrapped between parenthesis and the `;` operator should be the first term in the line. For example:
+
+    ...
+    (   alternative1
+    ;   alternative2
+    ;   ...
+    ),
+    ...
+
 If-then-else constructs
 -----------------------
 
