@@ -28,6 +28,21 @@ Indent your source file using tabs, not spaces. Use spaces for alignment that is
 
 Clauses for the same predicate should be separated by at most one blank line. Closely related predicates (e.g. a predicate followed by its auxiliary predicates) should be separated by one or two blank lines. Clauses of other predicates can be separated by two or three blank lines, depending on code complexity.
 
+Comments
+--------
+
+Use comments for information that is not obvious from the code. Write "inline" comments in a new line instead of in the same line after the code. For example:
+
+    ...,
+    goal1,
+    % comment about the consequences of the previous goal
+    % or about the next goal
+    goal2,
+    % ...
+    ....
+
+This helps avoiding long lines and keeps the comments aligned with the code.
+
 Goals in clause bodies
 ----------------------
 
