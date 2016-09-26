@@ -16,8 +16,6 @@ Store your files in a directory with a simple but descriptive name. Avoid using 
 
 * A loader file for your tests (which also loads your source files), usually named `tester.lgt` (this is the name expected by the testing automation script).
 
-The Logtalk source files can also use the alternative `.logtalk` file name extension if preferred.
-
 Source file names
 -----------------
 
@@ -44,6 +42,14 @@ Complex goals can be more readable, however, using several lines. For example:
         Templates
     ),
     ...
+
+Note the parenthesis alignment. Another example of this alignment is found in `initialization/1` directives with multiple goals:
+
+    :- initialization((
+        goal1,
+        goal2,
+        ...
+    )).
 
 If-then-else constructs
 -----------------------
