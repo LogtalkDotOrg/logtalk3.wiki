@@ -20,6 +20,13 @@ This tool provides two meta-predicates, `assertion/1-2`, which allows using of a
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/assertions/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/assertions/NOTES.md)
 
+Logtalk dead code scanner
+-------------------------
+
+This tool detects *likely* dead code in Logtalk entities and in Prolog modules compiled as objects:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/dead_code_scanner/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/dead_code_scanner/NOTES.md)
+
 Logtalk debugger
 ----------------
 
