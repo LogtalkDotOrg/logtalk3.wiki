@@ -1,7 +1,7 @@
 Text editing and code publishing support
 ----------------------------------------
 
-Logtalk includes support for several text editors (providing text editing services such as syntax highlight, code completion, code folding, templates, and snippets) and syntax highlighters (used for publishing source code on e.g Trac, Wikis, and web pages):
+Logtalk includes support for several text editors (providing text editing services such as syntax highlight, code completion, code folding, code navigation, templates, and snippets) and syntax highlighters (used for publishing source code on e.g Trac, Wikis, and web pages):
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding](https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding)
 
