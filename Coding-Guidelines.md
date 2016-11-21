@@ -65,6 +65,15 @@ Note the parenthesis alignment. Another example of this alignment is found in `i
         ...
     )).
 
+Yet another example can be found in entity `info/1` directives:
+
+    :- info([
+        version is 1.1,
+        author is 'John Doe',
+        date is 2016/11/21,
+        comment is 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.'
+    ]).
+
 Disjunctions
 ------------
 
