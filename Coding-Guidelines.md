@@ -33,7 +33,7 @@ Clauses for the same predicate should be separated by at most one blank line. Cl
 Comments
 --------
 
-Use comments for information that is not obvious from the code. Write "inline" comments in a new line instead of in the same line after the code. For example:
+Use comments for information that is not obvious from predicate names and variable names. Write "inline" comments in a new line instead of in the same line after the code. For example:
 
     ...,
     goal1,
@@ -118,6 +118,8 @@ Indent with one tab the goals between the generator goal and the goal that force
             write('Age: '), write(Age), nl, nl,
         fail.
     write_person_database.
+
+As failure-driven loops can mask unexpected failures, consider using in alternative the `forall/2` meta-predicate.
 
 Predicate arguments
 -------------------
