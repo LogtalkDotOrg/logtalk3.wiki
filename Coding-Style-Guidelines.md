@@ -32,6 +32,30 @@ Indent your source file using tabs, not spaces. Use spaces for alignment that is
 
 Clauses for the same predicate should be separated by at most one blank line. Closely related predicates (e.g. a predicate followed by its auxiliary predicates) should be separated by one or two blank lines. Clauses of other predicates can be separated by two or three blank lines, depending on code complexity.
 
+Directives layout
+-----------------
+
+The recommended layout for `initialization /1` directives is:
+
+    :- initialization((
+        goal1,
+        goal2,
+        ...
+    )).
+
+Similar for other directives. For example:
+
+    :- info([
+        version is 1.1,
+        author is 'John Doe',
+        date is 2016/11/21,
+        comment is 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.'
+    ]).
+
+    :- uses(list, [
+        append/3, member/2, select/3
+    ]).
+
 Comments
 --------
 
@@ -63,31 +87,12 @@ Complex goals can be more readable, however, using several lines. For example:
     ),
     ...
 
-Note the parenthesis alignment. Another example of this alignment is found in `initialization/1` directives with multiple goals:
-
-    :- initialization((
-        goal1,
-        goal2,
-        ...
-    )).
-
-Other examples can be found in e.g. `info/1` and `uses/2` directives:
-
-    :- info([
-        version is 1.1,
-        author is 'John Doe',
-        date is 2016/11/21,
-        comment is 'Lorem ipsum dolor sit amet, consectetur adipiscing elit.'
-    ]).
-
-    :- uses(list, [
-        append/3, member/2, select/3
-    ]).
+Note the parenthesis alignment.
 
 Meta-arguments
 --------------
 
-Goal arguments in meta-predicates calls (e.g. `findall/3`) should be simple. Ideally, a single predicate call. Complex meta-arguments are hard to read, debug, and, depending on the backend Prolog compiler, may result in poor performacne. If necessary, use a lambda expression of an auxiliary predicate.
+Goal arguments in meta-predicates calls (e.g. `findall/3`) should be simple. Ideally, a single predicate call. Complex meta-arguments are hard to read, debug, and, depending on the backend Prolog compiler, may result in poor performance. If necessary, use a lambda expression of an auxiliary predicate.
 
 Disjunctions
 ------------
