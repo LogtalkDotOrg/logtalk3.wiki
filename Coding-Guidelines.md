@@ -109,7 +109,7 @@ write instead:
 If-then-else constructs
 -----------------------
 
-An actual example of the recommended layout:
+Always use parenthesis around if-then-else constructs and always include the "else" part. I.e. write if necessary `(If -> Then; fail)` instead of `(If -> Then)`. An actual example of the recommended layout:
 
     is_prime(N, Sqrt, Prime) :-
         (   N > Sqrt ->
