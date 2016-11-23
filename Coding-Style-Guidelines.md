@@ -59,7 +59,7 @@ Similar for other directives. For example:
 Comments
 --------
 
-Use comments for information that is not obvious from predicate names and variable names. Write "inline" comments in a new line instead of in the same line after the code. For example:
+General comments on entities and predicates can often be moved to entity `info/1` and predicate `info/2` directives. The documenting tool can then be used to extract, format, and publish that information. Outside these directives, use code comments for information that is not obvious from predicate names and variable names. Write "inline" comments in a new line instead of in the same line after the code. For example:
 
     ...,
     goal1,
