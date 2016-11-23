@@ -4,7 +4,7 @@ Coding Guidelines
 Organizing your source files
 ----------------------------
 
-Store your files in a directory with a simple but descriptive name. Avoid using a name already in use in the current Logtalk distribution. Besides your source files, the directory may contain other utility and documentation files such as:
+Store your files in a directory with a simple but descriptive name. Avoid using a name already in use in the current Logtalk distribution. Besides your source files, the directory often contains utility and documentation files such as:
 
 * A loader file for your source files. Usually named `loader.lgt`, this file should load both your source files and any other files (e.g. library files) needed for compiling and running your code. Loader files may also be used to set appropriated flags for compiling and loading your source files. 
 
