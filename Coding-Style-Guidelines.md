@@ -87,7 +87,7 @@ Other examples can be found in e.g. `info/1` and `uses/2` directives:
 Meta-arguments
 --------------
 
-Goal arguments in meta-predicates calls should be simple. Ideally, a single predicate call. Complex meta-arguments are hard to read and, depending on the backend Prolog compiler, may result in poor performacne. If necessary, use a lambda expression of an auxiliary predicate.
+Goal arguments in meta-predicates calls (e.g. `findall/3`) should be simple. Ideally, a single predicate call. Complex meta-arguments are hard to read, debug, and, depending on the backend Prolog compiler, may result in poor performacne. If necessary, use a lambda expression of an auxiliary predicate.
 
 Disjunctions
 ------------
