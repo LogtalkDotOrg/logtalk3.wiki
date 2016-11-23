@@ -1,5 +1,5 @@
-Coding Guidelines
-=================
+Coding Style Guidelines
+=======================
 
 Organizing your source files
 ----------------------------
