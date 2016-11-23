@@ -92,6 +92,20 @@ Disjunctions should always be wrapped between parenthesis and the `;` operator s
     ),
     ...
 
+When the disjunction is the sole goal in a clause body, use instead separate clauses. For example, instead of:
+
+    head :-
+        (   alternative1
+        ;   alternative2
+        ).
+
+write instead:
+
+    head :-
+        alternative1.
+    head :-
+        alternative2.
+
 If-then-else constructs
 -----------------------
 
