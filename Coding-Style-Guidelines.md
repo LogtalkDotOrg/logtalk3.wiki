@@ -56,7 +56,9 @@ Complex goals can be more readable, however, using several lines. For example:
     ...
     setof(
         Template,
-        (current_predicate(Functor/Arity), functor(Template, Functor, Arity)),
+        (   current_predicate(Functor/Arity),
+            functor(Template, Functor, Arity)
+        ),
         Templates
     ),
     ...
@@ -81,6 +83,11 @@ Other examples can be found in e.g. `info/1` and `uses/2` directives:
     :- uses(list, [
         append/3, member/2, select/3
     ]).
+
+Meta-arguments
+--------------
+
+Goal arguments in meta-predicates calls should be simple. Ideally, a single predicate call. Complex meta-arguments are hard to read and, depending on the backend Prolog compiler, may result in poor performacne. If necessary, use a lambda expression of an auxiliary predicate.
 
 Disjunctions
 ------------
