@@ -1,6 +1,8 @@
 Coding Style Guidelines
 =======================
 
+In general, Prolog coding style guidelines also apply to Logtalk programming. Guidelines, including this one, should be taken as recommendation rather than dogma. Strict use of the guidelines here presented is only expected when contributing to the Logtalk distribution. When adapting this or other guidelines, your should strive for consistency and consensus within your development team.
+
 Organizing your source files
 ----------------------------
 
