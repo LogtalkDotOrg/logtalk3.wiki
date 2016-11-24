@@ -25,6 +25,11 @@ Source file names
 
 Logtalk source files use by default the `.lgt` file name extension. You can also use in alternative the `.logtalk` extension. When a source file contains a single entity, use the entity name for the source file name. For parametric objects and parametric categories, append the number of parameters to the file name. For source files containing multiple entities, use a descriptive name. In this case, the name is often the same as the name of the directory holding your files.
 
+Source file text encoding
+-------------------------
+
+Use preferably US-ASCII or a Unicode encoding such as UTF-8. Avoid ISO-Latin-X text encodings unless that's required by limitations on the backend Prolog compiler or client requirements. Ensure that any used text editor can correctly handle the chosen encoding.
+
 Source code layout and indentation
 ----------------------------------
 
