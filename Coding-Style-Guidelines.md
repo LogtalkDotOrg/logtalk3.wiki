@@ -97,7 +97,7 @@ Note the parenthesis alignment.
 Meta-arguments
 --------------
 
-Goal arguments in meta-predicates calls (e.g. `findall/3`) should be simple. Ideally, a single predicate call. Complex meta-arguments are hard to read, debug, and, depending on the backend Prolog compiler, may result in poor performance. If necessary, use a lambda expression of an auxiliary predicate.
+Goal arguments in meta-predicates calls (e.g. `findall/3`) should be simple. Ideally, a single predicate call. Complex meta-arguments are hard to read, debug, and, depending on the backend Prolog compiler, may result in poor performance. If necessary, use a lambda expression instead of an auxiliary predicate.
 
 Disjunctions
 ------------
