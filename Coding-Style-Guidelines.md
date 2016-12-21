@@ -48,7 +48,7 @@ The recommended layout for `initialization /1` directives is:
         ...
     )).
 
-Similar for other directives. For example:
+A single tab/level of indentation is for the directive arguments. The closing parenthesis are aligned with the directive operator so that the alignment is preserved no matter the personal choice for the tab setting. Similar for other directives. For example:
 
     :- info([
         version is 1.1,
