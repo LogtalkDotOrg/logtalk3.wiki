@@ -157,7 +157,7 @@ As failure-driven loops can mask unexpected failures, consider using in alternat
 Predicate arguments
 -------------------
 
-Use a single space after commas that separate predicate arguments.
+Use a single space after commas that separate predicate arguments to improve readability.
 
 Operators
 ---------
