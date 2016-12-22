@@ -75,6 +75,19 @@ General comments on entities and predicates can often be moved to entity `info/1
 
 This helps avoiding long lines, keeps the comments aligned with the code, and allows breaking long clauses into sections.
 
+Clause heads
+------------
+
+Long clause heads are sometimes unavoidable. For readability and independence of the personal choice for tab width, write: 
+
+    predicate_name(
+        first_argument, second_argument, ...,
+        n_argument, ...
+    ) :-
+        ...
+
+Trying to align the arguments with the opening parenthesis would make the alignment break under different tab widths or even worse lead to a mix of tabs and spaces for indentation.
+
 Goals in clause bodies
 ----------------------
 
