@@ -190,14 +190,16 @@ Use a single space before the `:-` operator in clause rules. Use a single space 
 Predicate names
 ---------------
 
-Use descriptive predicate names using underscores if necessary to link words. Do not use CamelCase notation for predicate names (e.g. write `number_of_sides`, not `numberOfSides`).
+Use descriptive predicate names using underscores if necessary to link words. Do not use CamelCase notation for predicate names (e.g. write `number_of_sides`, not `numberOfSides`). Avoid word abbreviations. But if you abbreviate a word, do so consistently.
 
-For dynamic predicates, Logtalk uses a convention of ending its names with an underscore (e.g. `random_seed_`).
+For dynamic predicates, Logtalk uses a convention of ending its names with an underscore (e.g. `random_seed_`) although this style is also sometimes used for auxiliary predicate names.
 
 Variable names
 --------------
 
-Use descriptive variable names in CamelCase notation (e.g. write `SourceFile`, not `Source_file`). In the case of singleton variables, use either the anonymous variable, `_`, or a variable name starting with an underscore followed with an uppercase letter (e.g. `_Width`). Note that the interpretation of variables that start with an underscore as either singleton variables or anonymous variables depends on the used back-end compiler (see the Logtalk compiler flag `underscore_variables` for more information).
+Use descriptive variable names in CamelCase notation (e.g. write `SourceFile`, not `Source_file`). Again, avoid word abbreviations. But if you do abbreviate words, be consistent.
+
+In the case of singleton variables, use either the anonymous variable, `_`, or a variable name starting with an underscore followed with an uppercase letter (e.g. `_Width`). Note that the interpretation of variables that start with an underscore as either singleton variables or anonymous variables depends on the used back-end compiler (see the Logtalk compiler flag `underscore_variables` for more information).
 
 Sequences
 ---------
