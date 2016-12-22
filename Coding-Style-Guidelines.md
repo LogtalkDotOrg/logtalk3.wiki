@@ -10,7 +10,7 @@ Store your files in a directory with a simple but descriptive name. Avoid using 
 
 * A loader file for your source files. Usually named `loader.lgt`, this file should load both your source files and any other files (e.g. library files) needed for compiling and running your code. Loader files may also be used to set appropriated flags for compiling and loading your source files. 
 
-* An informative `NOTES.txt` file with a description of your code, authorship, copyright, and licensing information.
+* An informative `NOTES.md` or `NOTES.txt` file with a description of your code, authorship, copyright, and licensing information.
 
 * A `SCRIPT.txt` file containing instructions on how to load your source files and sample queries.
 
