@@ -84,6 +84,13 @@ Logtalk includes a unit test tool, `lgtunit`, which supports several dialects fo
 
 Other highlights include support for testing automation, test set timeout options, determinism tests, testing of input/output predicates, and QuickCheck. Support is also provided for writing test results in TAP (Test Anything Protocol) and xUnit XML formats for use with continuous integration servers. 
 
+Logtalk code metrics tool
+-------------------------
+
+Logtalk includes an user-extensible code metrics tool, `code_metrics`:
+
+[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/code_metrics/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/code_metrics/NOTES.md)
+
 Logtalk on-line help
 --------------------
 
