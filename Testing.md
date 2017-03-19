@@ -55,3 +55,8 @@ The `logtalk_tester.sh` script can also be used on Windows operating-systems by 
     export PATH="$LOGTALKHOME/scripts":"$LOGTALKHOME/integration":$PATH
 
 When calling the scripts, you will need to use the `.sh` extension (e.g. use `yaplgt.sh` instead of simply `yaplgt`).
+
+Using a continuous integration server
+-------------------------------------
+
+The Logtalk unit test framework supports both TAP and xUnit output formats. Most CI servers support one or both formats for reporting and summarizing test results. In addition, the `logtalk_tester` script returns a non-zero exit value in case of failed tests and accepts user-defined arguments that are passed to application being tested.
