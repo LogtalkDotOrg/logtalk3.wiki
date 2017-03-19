@@ -59,4 +59,14 @@ When calling the scripts, you will need to use the `.sh` extension (e.g. use `ya
 Using a continuous integration server
 -------------------------------------
 
-The Logtalk unit test framework supports both TAP and xUnit output formats. Most CI servers support one or both formats for reporting and summarizing test results. In addition, the `logtalk_tester` script returns a non-zero exit value in case of failed tests and accepts user-defined arguments that are passed to application being tested.
+The Logtalk unit test framework supports both TAP and xUnit output formats. Most CI servers support one or both formats for reporting and summarizing test results. In addition, the `logtalk_tester` script returns a non-zero exit value in case of failed tests, accepts user-defined arguments that are passed to application being tested, and traverses directories recursively looking for test sets to execute.
+
+As an example, a CI server build script could contain:
+
+    # change directory to the test sets root directory
+    cd tests
+    # run all tests using the SWI-Prolog Logtalk pack, results in TAP
+    # format, and passing arguments foo, bar, and baz to the tests
+    logtalk_tester -p swipack -tap -- foo bar baz
+
+By configuring the CI server TAP support to look for `tap_report.txt` files recursively inside the `tests` directory, the build report will summarize and list the test results. By making the build script fail when the `logtalk_tester` script returns a non-zero value, the build will be marked as failed when there are failed tests. Consult your CI server documentation for details.
