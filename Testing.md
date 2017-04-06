@@ -65,8 +65,8 @@ As an example, a CI server build script could contain:
 
     # change directory to the test sets root directory
     cd tests
-    # run all tests using the SWI-Prolog Logtalk pack, results in TAP
-    # format, and passing arguments foo, bar, and baz to the tests
-    logtalk_tester -p swipack -tap -- foo bar baz
+    # run all tests using the SWI-Prolog Logtalk pack, with results in TAP format, code
+    # coverage reports in XML format, and passing arguments foo, bar, and baz to the tests
+    logtalk_tester -p swipack -tap -c xml -- foo bar baz
 
-By configuring the CI server TAP support to look for `tap_report.txt` files recursively inside the `tests` directory, the build report will summarize and list the test results. By making the build script fail when the `logtalk_tester` script returns a non-zero value, the build will be marked as failed when there are failed tests. Consult your CI server documentation for details.
+By configuring the CI server TAP support to look for `tap_report.txt` files recursively inside the `tests` directory, the build report will summarize and list the test results. By making the build script fail when the `logtalk_tester` script returns a non-zero value, the build will be marked as failed when there are failed tests. Consult your CI server documentation for details. Most CI servers have HTML publishing plug-ins that should allow linking to the code coverage reports in the build page. But depending on the plug-in and on the web browsers used to view build results, you may need to convert the XML reports to HTML (instead of relying in the browser doing the conversion on the fly).
