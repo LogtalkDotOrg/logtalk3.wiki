@@ -59,7 +59,9 @@ When calling the scripts, you will need to use the `.sh` extension (e.g. use `ya
 Using a continuous integration server
 -------------------------------------
 
-The Logtalk unit test framework supports both TAP and xUnit output formats. Most CI servers support one or both formats for reporting and summarizing test results. In addition, the `logtalk_tester` script returns a non-zero exit value in case of failed tests, accepts user-defined arguments that are passed to application being tested, and traverses directories recursively looking for test sets to execute.
+The Logtalk unit test framework supports both TAP and xUnit output formats. Most CI servers support one or both formats for reporting and summarizing test results. In addition, the `logtalk_tester` automation script returns a non-zero exit value in case of failed tests, accepts user-defined arguments that are passed to application being tested, and traverses (by default) directories recursively looking for test sets to execute:
+
+[logtalk_tester man page](http://logtalk.org/man/logtalk_tester.html)
 
 As an example, a CI server build script could contain:
 
@@ -70,3 +72,5 @@ As an example, a CI server build script could contain:
     logtalk_tester -p swipack -tap -c xml -- foo bar baz
 
 By configuring the CI server TAP support to look for `tap_report.txt` files recursively inside the `tests` directory, the build report will summarize and list the test results. By making the build script fail when the `logtalk_tester` script returns a non-zero value, the build will be marked as failed when there are failed tests. Consult your CI server documentation for details. Most CI servers have HTML publishing plug-ins that should allow linking to the code coverage reports in the build page. But depending on the plug-in and on the web browsers used to view build results, you may need to convert the XML reports to HTML (instead of relying in the browser doing the conversion on the fly) using a XSLT processor called as part of the build process.
+
+Caveat: Logtalk can act as a shared resource when doing concurrent builds. When two or more builds use the same Logtalk resources (e.g. library or tool files), a race condition may happen if the builds try to compile and load the same file. CI servers usually support, natively or using a plug-in, a way to throttle concurrent builds and/or the definition of locks for shared resources.
