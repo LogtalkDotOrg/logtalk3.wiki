@@ -59,9 +59,7 @@ When calling the scripts, you will need to use the `.sh` extension (e.g. use `ya
 Using a continuous integration server
 -------------------------------------
 
-The Logtalk unit test framework supports both TAP and xUnit output formats. Most CI servers support one or both formats for reporting and summarizing test results. In addition, the `logtalk_tester` automation script returns a non-zero exit value in case of failed tests, accepts user-defined arguments that are passed to application being tested, and traverses (by default) directories recursively looking for test sets to execute:
-
-[logtalk_tester man page](http://logtalk.org/man/logtalk_tester.html)
+The Logtalk unit test framework supports both TAP and xUnit output formats. Most CI servers support one or both formats for reporting and summarizing test results. In addition, the `logtalk_tester` automation script returns a non-zero exit value in case of failed tests, accepts user-defined arguments that are passed to application being tested, and traverses (by default) directories recursively looking for test sets to execute. See the script [man page](http://logtalk.org/man/logtalk_tester.html) for details.
 
 As an example, a CI server build script could contain:
 
