@@ -29,7 +29,7 @@ To run **all** tests distributed with Logtalk, type:
 
 If you didn't use one of the provided Logtalk installers or the installation script, you may need to type `logtalk_tester.sh` instead of just `logtalk_tester`.
 
-To identifiers for the supported back-end Prolog compilers can be listed by typing:
+The identifiers for the supported back-end Prolog compilers can be listed by typing:
 
     $ logtalk_tester -h
     ...
