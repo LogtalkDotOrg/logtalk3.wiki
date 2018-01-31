@@ -55,6 +55,10 @@ But for the Logtalk own files you cannot use the same trick as the order (show a
 
 ## More information
 
+For example embedding scripts for selected backend Prolog compilers, see:
+
+[https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/](https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/)
+
 For embedding details for specific backend Prolog compilers see those compilers documentation and the following notes:
 
 [https://github.com/LogtalkDotOrg/logtalk3/blob/master/adapters/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/blob/master/adapters/NOTES.md)
