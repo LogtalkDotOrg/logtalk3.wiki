@@ -86,3 +86,7 @@ Caveat: Logtalk can act as a shared resource when doing concurrent builds. When 
     logtalk_library_path(scratch_directory, Directory) :-
         uuid:uuid(UUID),
         atom_concat('/tmp/', UUID, Directory).
+
+Alternatively, start the Logtalk integration script for SWI-Prolog using the `-f` option to load the code from a file. For example:
+
+    $ swilgt -f "multiple_logtalk_instances_setup.pl"
