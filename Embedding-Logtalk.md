@@ -12,7 +12,7 @@ The Logtalk 3 compiler and runtime are implemented using both Prolog and Logtalk
 Assuming, for example, that you're using a POSIX system and GNU Prolog as the backend compiler, we need to copy the adapter and default paths files to the directory where we're collecting all the files (`$HOME/collect` in our example):
 
     $ cp $LOGTALKHOME/adapters/gnu.pl $HOME/collect/gnu.pl
-    $ cp $LOGTALKHOME/paths/paths.pl $HOME/collect/paths.pl
+    $ cp $LOGTALKHOME/paths/paths_core.pl $HOME/collect/paths_core.pl
     $ cp $LOGTALKHOME/core/core.pl $HOME/collect/core.pl
 
 Now that we have all the necessary files in one place, its a good idea to take a look to the files in the `integration` directory for the chosen backend Prolog compiler and check if some changes to the core files are advised. For example, in the case of GNU Prolog, we can edit the `$HOME/collect/core.pl` file and add the line `:- built_in.` to the top to give all the predicates implementing the Logtalk compiler and runtime `built-in` status. After this step, the details to embed the collected Prolog files that implement Logtalk depend on the backend Prolog compiler.
@@ -47,19 +47,23 @@ Your application may use libraries with their own loader files. If so, these fil
 
 Now that we have all necessary application files in the `$HOME/collect_app_files/` directory, we can concatenate them in a single Prolog file (on POSIX system we can use the `cat` utility in an automation script), say, `app_resources.pl `:
 
-    $ cat $(ls -t "$HOME/collect_app_files/*.pl") > app_resources.pl
+    $ cat $(ls -t $HOME/collect_app_files/*.pl) > app_resources.pl
 
-But for the Logtalk own files you cannot use the same trick as the order (show above) is important. Not a problem as there are only seven files to concatenate into, say, a `logtalk_resources.pl` file:
+But for the Logtalk own files you cannot use the same trick as the order (show above) is important. Not a problem as there are only nine files to concatenate into, say, a `logtalk_resources.pl` file:
 
-    $ cat expanding_*_lgt.pl monitoring_*_lgt.pl forwarding_*_lgt.pl user_*_lgt.pl logtalk_*_lgt.pl core_messages_*_lgt.pl core.pl > logtalk_resources.pl
+    $ cd $HOME/collect
+    $ cp $LOGTALKHOME/adapters/swi.pl .
+    $ cp $LOGTALKHOME/paths/paths_core.pl .
+    $ cp $LOGTALKHOME/core/core.pl .
+    $ cat swi.pl paths_core.pl expanding_*_lgt.pl monitoring_*_lgt.pl forwarding_*_lgt.pl user_*_lgt.pl logtalk_*_lgt.pl core_messages_*_lgt.pl core.pl > logtalk_resources.pl
 
 We just need an intermediate step before generating the `.qlf` file:
 
-    $ cat logtalk_resources.pl app_resources.pl > resources.pl
+    $ cat logtalk_resources.pl ../collect_app_files/app_resources.pl > resources.pl
 
 With all the code in a single file, we can now compiled it into a `.qlf` file:
 
-    $ swipl -q -g "qcompile(resources), halt"
+    $ swipl -q -g "qcompile(resources)" -t halt
 
 ## More information
 
