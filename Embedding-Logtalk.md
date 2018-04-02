@@ -39,7 +39,7 @@ To embed not only Logtalk but also a Logtalk application, we also need to collec
          set_logtalk_flag(scratch_directory, '$HOME/collect_app_files'),
          logtalk_load(loader, [clean(on)]).
 
-Turning off the `source_data` flag minimizes the size of the generated code (assuming our application doesn't require the extended set of source data for reflective computations). As we don't want to collect intermediate Prolog files for the loader files themselves, we load them using the option `clean(on)`. This assumes, of course, that the loader files don't do anything else than loading the application files (as recommended).
+Turning off the `source_data` flag minimizes the size of the generated code (assuming our application doesn't require the extended set of source data for reflective computations). Setting the `context_switching_calls` flag to `deny` ensures that the `<</2` debugging control construct cannot be used to break encapsulation in the final version of our application. As we don't want to collect an intermediate Prolog file for the loader file itself, we load it using the option `clean(on)`. This assumes, of course, that the loader files don't do anything else than loading the application files (as recommended).
 
 Your application may use libraries with their own loader files. If so, these files should be deleted before proceeding:
 
@@ -57,7 +57,7 @@ We just need an intermediate step before generating the `.qlf` file:
 
     $ cat logtalk_resources.pl app_resources.pl > resources.pl
 
-With all the code in a single file, we can now compiled into a `.qlf` file:
+With all the code in a single file, we can now compiled it into a `.qlf` file:
 
     $ swipl -q -g "qcompile(resources), halt"
 
