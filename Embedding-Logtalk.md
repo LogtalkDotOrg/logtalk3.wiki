@@ -45,11 +45,7 @@ Your application may use libraries with their own loader files. If so, these fil
 
     $ rm -f "$HOME/collect_app_files/*loader*"
 
-Now that we have all necessary application files in the `$HOME/collect_app_files/` directory, we can concatenate them in a single Prolog file (on POSIX system we can use the `cat` utility in an automation script), say, `resources.pl`, that will be compiled into a `.qlf` file:
-
-    $ swipl -q -g "qcompile(resources), halt"
-
-When our application is made of a large number of Logtalk source files, it's easier to use a separate scratch directory for the application files so that they can be concatenated in a single step without forcing us to enumerate all files. For example, on a POSIX system and assuming a `$HOME/collect_app_files` scratch directory, we could type:
+Now that we have all necessary application files in the `$HOME/collect_app_files/` directory, we can concatenate them in a single Prolog file (on POSIX system we can use the `cat` utility in an automation script), say, `app_resources.pl `:
 
     $ cat $(ls -t "$HOME/collect_app_files/*.pl") > app_resources.pl
 
@@ -57,9 +53,13 @@ But for the Logtalk own files you cannot use the same trick as the order (show a
 
     $ cat expanding_*_lgt.pl monitoring_*_lgt.pl forwarding_*_lgt.pl user_*_lgt.pl logtalk_*_lgt.pl core_messages_*_lgt.pl core.pl > logtalk_resources.pl
 
-Now we just need an intermediate step before generating the `.qlf` file:
+We just need an intermediate step before generating the `.qlf` file:
 
     $ cat logtalk_resources.pl app_resources.pl > resources.pl
+
+With all the code in a single file, we can now compiled into a `.qlf` file:
+
+    $ swipl -q -g "qcompile(resources), halt"
 
 ## More information
 
