@@ -41,17 +41,25 @@ To embed not only Logtalk but also a Logtalk application, we also need to collec
 
 Turning off the `source_data` flag minimizes the size of the generated code (assuming our application doesn't require the extended set of source data for reflective computations). As we don't want to collect intermediate Prolog files for the loader files themselves, we load them using the option `clean(on)`. This assumes, of course, that the loader files don't do anything else than loading the application files (as recommended).
 
+Your application may use libraries with their own loader files. If so, these files should be deleted before proceeding:
+
+    $ rm -f "$HOME/collect_app_files/*loader*"
+
 Now that we have all necessary application files in the `$HOME/collect_app_files/` directory, we can concatenate them in a single Prolog file (on POSIX system we can use the `cat` utility in an automation script), say, `resources.pl`, that will be compiled into a `.qlf` file:
 
     $ swipl -q -g "qcompile(resources), halt"
 
 When our application is made of a large number of Logtalk source files, it's easier to use a separate scratch directory for the application files so that they can be concatenated in a single step without forcing us to enumerate all files. For example, on a POSIX system and assuming a `$HOME/collect_app_files` scratch directory, we could type:
 
-    cat $(ls -t $HOME/collect_app_files/*.pl) > app_resources.pl
+    $ cat $(ls -t "$HOME/collect_app_files/*.pl") > app_resources.pl
 
-But for the Logtalk own files you cannot use the same trick as the order (show above) is important. Not a problem as there are only seven files to concatenate into, say, a `logtalk_resources.pl` file. Now we just need an intermediate step before generating the `.qlf` file:
+But for the Logtalk own files you cannot use the same trick as the order (show above) is important. Not a problem as there are only seven files to concatenate into, say, a `logtalk_resources.pl` file:
 
-    cat logtalk_resources.pl app_resources.pl > resources.pl
+    $ cat expanding_*_lgt.pl monitoring_*_lgt.pl forwarding_*_lgt.pl user_*_lgt.pl logtalk_*_lgt.pl core_messages_*_lgt.pl core.pl > logtalk_resources.pl
+
+Now we just need an intermediate step before generating the `.qlf` file:
+
+    $ cat logtalk_resources.pl app_resources.pl > resources.pl
 
 ## More information
 
