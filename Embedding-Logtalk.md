@@ -65,6 +65,8 @@ With all the code in a single file, we can now compiled it into a `.qlf` file:
 
     $ swipl -q -g "qcompile(resources)" -t halt
 
+These steps are just a guideline. You may want e.g. to add a settings file, set other flags for compiling the final version of your application, or include required foreign language resources.
+
 ## More information
 
 For example embedding scripts for selected backend Prolog compilers, see:
