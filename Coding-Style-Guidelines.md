@@ -153,7 +153,15 @@ Always use parenthesis around if-then-else constructs and always include the "el
             is_prime(N2, Sqrt, Prime)
         ).
 
-Use a tab between the opening parenthesis and the first goal. Also use a tab between the `;` and the goal that follows. Align vertically the opening parenthesis, the `;`, and the closing parenthesis.
+Use a tab between the opening parenthesis and the first goal. Also use a tab between the `;` and the goal that follows. Align vertically the opening parenthesis, the `;`, and the closing parenthesis. A common variant is to write:
+
+    is_prime(N, Sqrt, Prime) :-
+        (   N > Sqrt
+        ->  true
+        ;   Prime mod N > 0,
+            N2 is N + 2,
+            is_prime(N2, Sqrt, Prime)
+        ).
 
 Failure-driven loops
 --------------------
