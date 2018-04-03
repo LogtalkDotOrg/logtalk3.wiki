@@ -167,7 +167,7 @@ Indent with one tab the goals between the generator goal and the goal that force
         fail.
     write_person_database.
 
-As failure-driven loops can mask unexpected failures, consider using in alternative the `forall/2` meta-predicate.
+In cases where a failure-driven loop can mask unexpected failures, consider using in alternative the `forall/2` meta-predicate.
 
 Predicate arguments
 -------------------
