@@ -88,7 +88,7 @@ Long clause heads are sometimes unavoidable. For readability and independence of
     ) :-
         ...
 
-Trying to align the arguments with the opening parenthesis would make the alignment break under different tab widths or even worse lead to a mix of tabs and spaces for indentation.
+Trying to align the arguments with the opening parenthesis would make the alignment break under different tab widths or even worse could result in a mix of tabs and spaces for indentation.
 
 Goals in clause bodies
 ----------------------
