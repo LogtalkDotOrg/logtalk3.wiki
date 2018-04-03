@@ -194,7 +194,7 @@ Predicate names
 
 Use descriptive predicate names using underscores if necessary to link words. Do not use CamelCase notation for predicate names (e.g. write `number_of_sides`, not `numberOfSides`). Avoid word abbreviations. But if you abbreviate a word, do so consistently.
 
-For dynamic predicates, Logtalk uses a convention of ending its names with an underscore (e.g. `random_seed_`) although this style is also sometimes used for auxiliary predicate names.
+For dynamic predicates, Logtalk uses a convention of ending its names with an underscore (e.g. `random_seed_`) although this style is sometimes also used for auxiliary predicate names.
 
 For public predicates, when defining an interface, always consider reusing names. This makes APIs easier to understand and use. For example, the predicate `member/2` is used with both lists and sets. The predicate `size/2` is used with both dictionaries and heaps. Most developer tools that require processing files, directories, and libraries share a common interface.
 
