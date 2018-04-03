@@ -20,7 +20,7 @@ Store your files in a directory with a simple but descriptive name. Avoid using 
 
 * A _doclet_ file for generating documentation and diagrams for your source code, usually named `doclet.lgt` (this is the name expected by the doclet automation script).
 
-If you are using a version control system, the [coding](https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding) directory contains _ignore_ files for several systems.
+If you are using a version control system, the [coding](https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding) directory contains _ignore files_ for several systems.
 
 Source file names
 -----------------
