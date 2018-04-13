@@ -103,3 +103,7 @@ A second example using GNU Prolog and assuming a POSIX system:
         decompose_file_name(Name, _, Prefix, _),
         atom_concat('/tmp/', Prefix, Directory),
         make_directory(Directory).
+
+In Logtalk 3.16.0 or later, you can add this code to a file, e.g. `multiple_logtalk_instances_setup.pl` and then start Logtalk using:
+
+    $ gplgt --init-goal "consult(multiple_logtalk_instances_setup)"
