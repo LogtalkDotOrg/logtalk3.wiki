@@ -93,7 +93,7 @@ Alternatively, start the Logtalk integration script for SWI-Prolog using the `-f
 
     $ swilgt -f "multiple_logtalk_instances_setup.pl"
 
-A second example using GNU Prolog:
+A second example using GNU Prolog and assuming a POSIX system:
 
     :- multifile(logtalk_library_path/2).
     :- dynamic(logtalk_library_path/2).
