@@ -92,3 +92,14 @@ Caveat: Logtalk can act as a shared resource when doing concurrent builds. When 
 Alternatively, start the Logtalk integration script for SWI-Prolog using the `-f` option to load the code from a file. For example:
 
     $ swilgt -f "multiple_logtalk_instances_setup.pl"
+
+A second example using GNU Prolog:
+
+    :- multifile(logtalk_library_path/2).
+    :- dynamic(logtalk_library_path/2).
+
+    logtalk_library_path(scratch_directory, Directory) :-
+        temporary_name(lgtXXXXXX, Name),
+        decompose_file_name(Name, _, Prefix, _),
+        atom_concat('/tmp/', Prefix, Directory),
+        make_directory(Directory).
