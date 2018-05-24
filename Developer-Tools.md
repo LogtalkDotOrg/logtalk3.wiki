@@ -147,6 +147,6 @@ Notes: if you're using a recent SWI-Prolog development version you may use the `
 
 Notes: full paths should be used; no quotes should be used.
 
-Using PDT also requires using specific Logtalk settings. The [settings-sample.lgt](https://github.com/LogtalkDotOrg/logtalk3/tree/master/settings-sample.lgt) file includes two sets of settings for PDT: a basic one and an extended one for allowing use of the SWI-Prolog graphical debugger for tracing Logtalk code.
+Using PDT also **requires** using specific Logtalk settings. The [settings-sample.lgt](https://github.com/LogtalkDotOrg/logtalk3/tree/master/settings-sample.lgt) file includes two sets of settings for PDT: a basic one and an extended one for allowing use of the SWI-Prolog graphical debugger for tracing Logtalk code. See the comments in the file on how to use settings files.
 
 Currently supported PDT features include consulting Logtalk source files, the source file outline (which requires the source code to be consulted first), and selecting a goal and searching for all declarations and definitions (you must select the whole goal and control-click on the selection).
