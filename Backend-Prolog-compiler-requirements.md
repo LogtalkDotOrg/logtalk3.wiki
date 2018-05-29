@@ -8,6 +8,8 @@ Logtalk requires a backend Prolog compiler that supports both official and de fa
 
 The `setup_call_cleanup/3` predicate is only required for systems providing a compatible threads implementation and for support of some tools features that require checking query determinism. In the second case, it can be replaced by the `call_cleanup/2` predicate.
 
+It is possible to hack around missing `format/2-3` predicates but the workaround is partial and slow, although it would allow basic usage of Logtalk. 
+
 Logtalk coinduction features requires that the backend Prolog compiler supports cyclic terms and either the `*->/2` soft-cut control construct or the `if/3` soft-cut built-in predicate.
 
 In addition, Logtalk requires basic access to the operating-system (either as Prolog built-in predicates or as library predicates) including:
