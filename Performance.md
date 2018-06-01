@@ -7,3 +7,7 @@ Local calls to object (or category) predicates have zero overhead, as expected, 
 * Dynamic binding (object bound at runtime time): 2
 
 Static binding is the common case with libraries and most application code; it requires compiling code with the `optimize` flag turned on. Dynamic binding numbers are after the first call (i.e. after the generalization of the query is cached). All numbers with the `events` flag set to `deny` (setting this flag to `allow` adds an overhead of 5 inferences to the numbers above).
+
+The dynamic binding caches assume the used backend Prolog compiler does indexing of dynamic predicates. This is a common feature of modern Prolog systems but the actual details vary from system to system and may have an impact on dynamic binding performance.
+
+Another aspect of performance, but one that affects both Logtalk and Prolog code, is the characteristics of the Prolog VM. The Logtalk distribution includes a `benchmarks` example to help evaluate performance with specific backend Prolog systems. 
