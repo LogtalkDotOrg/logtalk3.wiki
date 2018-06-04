@@ -5,6 +5,11 @@ Local predicate calls
 
 Local calls to object (or category) predicates have zero overhead, as expected, compared with local Prolog calls.
 
+Calls to module predicates
+--------------------------
+
+Local calls from an object (or category) to a module predicate have zero overhead.
+
 Messages
 --------
 
