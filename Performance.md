@@ -18,4 +18,7 @@ Static binding is the common case with libraries and most application code; it r
 
 The dynamic binding caches assume the used backend Prolog compiler does indexing of dynamic predicates. This is a common feature of modern Prolog systems but the actual details vary from system to system and may have an impact on dynamic binding performance.
 
-Another aspect of performance, but one that affects both Logtalk and Prolog code, is the characteristics of the Prolog VM. The Logtalk distribution includes a [`benchmarks`](https://github.com/LogtalkDotOrg/logtalk3/tree/master/examples/benchmarks) example to help evaluate performance with specific backend Prolog systems. A table with [results](https://logtalk.org/performance.html) for a subset of the supported systems is also available in the Logtalk website.
+Other considerations
+--------------------
+
+One aspect of performance, that affects both Logtalk and Prolog code, is the characteristics of the Prolog VM. The Logtalk distribution includes a [`benchmarks`](https://github.com/LogtalkDotOrg/logtalk3/tree/master/examples/benchmarks) example to help evaluate performance with specific backend Prolog systems. A table with [results](https://logtalk.org/performance.html) for a subset of the supported systems is also available in the Logtalk website.
