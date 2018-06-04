@@ -1,6 +1,14 @@
 Logtalk is implemented as a _trans-compiler_ to Prolog. When compiling predicates, it preserves in the generated Prolog code all cases of first-argument indexing and tail-recursion. In practice, this mean that if you know how to write efficient Prolog predicates, you already know how to write Logtalk predicates.
 
-Local calls to object (or category) predicates have zero overhead, as expected, compared with local Prolog calls. For messages, Logtalk implements both static binding and dynamic binding. For dynamic binding, a caching mechanism is used by the runtime. It's useful to measure the performance overhead in _number of inferences_ compared with plain Prolog/Prolog modules. The results for Logtalk 3.17.0 and later versions are:
+Local predicate calls
+---------------------
+
+Local calls to object (or category) predicates have zero overhead, as expected, compared with local Prolog calls.
+
+Messages
+--------
+
+For messages, Logtalk implements both static binding and dynamic binding. For dynamic binding, a caching mechanism is used by the runtime. It's useful to measure the performance overhead in _number of inferences_ compared with plain Prolog/Prolog modules. The results for Logtalk 3.17.0 and later versions are:
 
 * Static binding: 0
 * Dynamic binding (object bound at compile time): 1
