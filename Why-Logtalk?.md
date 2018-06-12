@@ -17,7 +17,9 @@ Prolog modules, however, provide different semantics for implicit and explicit q
 Clear distinction between declaring a predicate and defining a predicate
 ------------------------------------------------------------------------
 
-Logtalk provides clear closed world assumption semantics. Messages and calls for declared but undefined predicates fail. Messages or calls for unknown (not declared) predicates throw an error. Note that this is a fundamental requirement for protocols/interfaces: we must be able to *declare* a predicate without necessarily *defining* it. 
+Logtalk provides clear closed world assumption semantics. Messages and calls for declared but undefined predicates fail. Messages or calls for unknown (not declared) predicates throw an error. Note that this is a fundamental requirement for protocols/interfaces: we must be able to *declare* a predicate without necessarily *defining* it.
+
+In contrast, im most module systems it's a compiler error to try to export a predicate that is not defined. Hacking the absence of a protocol/interface concept in module systems using `include/1` directives also works if the predicate is dynamic, discontiguous, or multifile as there are no scope directives.
 
 Simple scope rules for all Logtalk flags
 ----------------------------------------
