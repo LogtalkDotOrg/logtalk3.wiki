@@ -30,3 +30,28 @@ Enforcement of encapsulation
 ----------------------------
 
 Which you may able to do without iff you have strong team discipline.
+
+Logtalk objects subsume Prolog modules
+--------------------------------------
+
+Logtalk objects *subsume* Prolog modules but the reverse is not true in general. As Prolog modules *are* objects, prototypes to be exact, any module-based solution can be easily translated into an object-based solution. So easy in fact that the Logtalk compiler does it for you (minus some proprietary stuff that choke it, which varies from Prolog system to Prolog system; blame lack of standardization).
+
+    :- module(foo, [bar/1, baz2]).
+    ...
+
+or
+
+    :- module(foo, []).
+    :- export([bar/1, baz2]).
+    ...
+
+is simply interpreted by the Logtalk compiler as:
+
+    :- object(foo).
+        :- public([bar/1, baz2]).
+        ...
+    :- end_object.
+
+It's equally readable, the performance is basically the same, and just one more directive, end_object/0, that a decent editor will type for you by expanding an object template.
+
+But you can't go from an object solution to a module solution easily or without significant hacking when you're taking advantage of e.g. inheritance, self/super calls, protocols, parametric objects, ... Using a more general solution is worthy by itself and orthogonal to whole programming in the small/large perspective.
