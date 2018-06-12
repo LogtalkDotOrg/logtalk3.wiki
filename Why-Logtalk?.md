@@ -3,7 +3,7 @@ Logtalk is designed to _extend_ Prolog, not to replace it. It provides, however,
 Separation between interface and implementation
 -----------------------------------------------
 
-Protocols are first-class entities in Logtalk. Being able to define a protocol/interface and provide multiple implementations is one of the most basic features for an encapsulation mechanisms. Its absence in module systems twists practice and leads to non scalable, brittle solutions. The current and recommended practice with Prolog modules is that *exported* predicates should not clash. I.e. modules, as encapsulation units, are in practice only there to prevent clashes in *private* predicates.
+Protocols are first-class entities in Logtalk. Being able to define a protocol (or interface) and provide multiple implementations is one of the most basic features for an encapsulation mechanisms. Its absence in module systems twists practice and leads to non scalable, brittle solutions. The current and recommended practice with Prolog modules is that *exported* predicates should not clash. I.e. modules, as encapsulation units, are in practice only there to prevent clashes in *private* predicates. The preference for `use_module/1` directives over `use_module/2`directives or explicit qualification means that adding a new exported predicate to a module can cause a module conflict and thus break existing applications that necessarily don't use the new predicate.
 
 Same semantics for implicit and explicit qualified calls
 --------------------------------------------------------
