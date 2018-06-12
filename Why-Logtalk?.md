@@ -1,0 +1,28 @@
+Logtalk is designed to _extend_ Prolog, not to replace it. It provides, however, an alternative for Prolog modules. Logtalk also fixes some murky semantics found in Prolog and improves some it its key mechanisms. Note that all advantages described next coexist with Prolog. I.e. Logtalk acts strictly as an _add-on_. It does not patch or modify Prolog own built-in features.
+
+Separation between interface and implementation
+-----------------------------------------------
+
+Protocols are first-class entities in Logtalk. Being able to define a protocol/interface and provide multiple implementations is one of the most basic features for an encapsulation mechanisms. Its absence in module systems twists practice and leads to non scalable, brittle solutions. The current and recommended practice with Prolog modules is that *exported* predicates should not clash. I.e. modules, as encapsulation units, are in practice only there to prevent clashes in *private* predicates.
+
+Same semantics for implicit and explicit qualified calls
+--------------------------------------------------------
+
+In Logtalk, implicit message sending, using `uses/2` directive to resolve the messages, and explicit message sending, using the `::/2` control construct have the same semantics for both meta-predicates and non meta-predicates. I.e. using using implicit or explicit messages is simply a matter of programming style and programmer preference. For meta-predicates, this results in clear and clean meta-predicate semantics: meta-arguments are **always** called in the meta-predicate _calling context_.
+
+Prolog modules, however, provide different semantics for implicit and explicit qualified calls. Calling the same meta-predicate with implicit qualification (by using `use_module/1-2` directives) results in the meta-arguments being called in the meta-predicate _calling context_. But calling a module meta-predicate using explicit qualification results in the meta-arguments being called in the meta-predicate _definition context_, not in the _calling context_.
+
+Clear distinction between declaring a predicate and defining a predicate
+------------------------------------------------------------------------
+
+Logtalk provides clear closed world assumption semantics. Messages and calls for declared but undefined predicates fail. Messages or calls for unknown (not declared) predicates throw an error. Note that this is a fundamental requirement for protocols/interfaces: we must be able to *declare* a predicate without necessarily *defining* it. 
+
+Simple scope rules for all Logtalk flags
+----------------------------------------
+
+The `set_logtalk_flag` **directive** is always local to their scope, which can be an entity or a source file. Only calls to the `set_logtalk_flag` built-in **predicate** set the global default value for a flag.
+
+Enforcement of encapsulation
+----------------------------
+
+Which you may able to do without iff you have strong team discipline.
