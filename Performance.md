@@ -28,7 +28,7 @@ Static binding is the common case with libraries and most application code; it r
 
 The dynamic binding caches assume the used backend Prolog compiler does indexing of dynamic predicates. This is a common feature of modern Prolog systems but the actual details vary from system to system and may have an impact on dynamic binding performance.
 
-Note that messages to _self_, `::/1`, always use dynamic binding as the object that receives the message is only know at runtime.
+Note that messages to _self_ (`::/1` calls) always use dynamic binding as the object that receives the message is only know at runtime.
 
 Other considerations
 --------------------
