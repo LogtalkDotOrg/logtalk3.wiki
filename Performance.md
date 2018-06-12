@@ -18,7 +18,7 @@ Local calls from an object (or category) to a module predicate have zero overhea
 Messages
 --------
 
-For messages, i.e. `::/1-2` calls, Logtalk implements static binding and dynamic binding. For dynamic binding, a caching mechanism is used by the runtime. It's useful to measure the performance overhead in _number of inferences_ compared with plain Prolog/Prolog modules. The results for Logtalk 3.17.0 and later versions are:
+For `::/1-2` calls Logtalk implements static binding and dynamic binding. For dynamic binding, a caching mechanism is used by the runtime. It's useful to measure the performance overhead in _number of inferences_ compared with plain Prolog/Prolog modules. The results for Logtalk 3.17.0 and later versions are:
 
 * Static binding: 0
 * Dynamic binding (object bound at compile time): 1
