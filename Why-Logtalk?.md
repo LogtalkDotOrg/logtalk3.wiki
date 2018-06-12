@@ -24,7 +24,9 @@ In contrast, im most module systems it's a compiler error to try to export a pre
 Simple scope rules for all Logtalk flags
 ----------------------------------------
 
-The `set_logtalk_flag` **directive** is always local to their scope, which can be an entity or a source file. Only calls to the `set_logtalk_flag` built-in **predicate** set the global default value for a flag. In contrast, some Prolog flags have local scope while others have global scope. Worse, there are differences between Prolog systems that support modules with some flags being local to a module in a system and global in another.
+The `set_logtalk_flag` **directive** is always local to their scope, which can be an entity or a source file. Only calls to the `set_logtalk_flag` built-in **predicate** set the global default value for a flag.
+
+In contrast, some Prolog flags have local scope while others have global scope. Worse, there are differences between Prolog systems that support modules with some flags being local to a module in a system and global in another. A notable case are `op/3` directives, which are local to modules in some systems and global in others.
 
 Enforcement of encapsulation
 ----------------------------
