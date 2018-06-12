@@ -5,6 +5,11 @@ Local predicate calls
 
 Local calls to object (or category) predicates have zero overhead, as expected, compared with local Prolog calls.
 
+Calls to imported or inherited predicates
+-----------------------------------------
+
+Assuming the `optimize` flag is turned on, `^^/1` calls, have zero overhead.
+
 Calls to module predicates
 --------------------------
 
@@ -22,6 +27,8 @@ For messages, Logtalk implements both static binding and dynamic binding. For dy
 Static binding is the common case with libraries and most application code; it requires compiling code with the `optimize` flag turned on. Dynamic binding numbers are after the first call (i.e. after the generalization of the query is cached). All numbers with the `events` flag set to `deny` (setting this flag to `allow` adds an overhead of 5 inferences to the numbers above).
 
 The dynamic binding caches assume the used backend Prolog compiler does indexing of dynamic predicates. This is a common feature of modern Prolog systems but the actual details vary from system to system and may have an impact on dynamic binding performance.
+
+Note that messages to _self_, `::/1`, always use dynamic binding as the object that receives the message is only know at runtime.
 
 Other considerations
 --------------------
