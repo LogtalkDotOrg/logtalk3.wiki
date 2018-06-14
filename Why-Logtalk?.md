@@ -56,10 +56,12 @@ or
 
 is simply interpreted by the Logtalk compiler as:
 
+```logtalk
     :- object(foo).
         :- public([bar/1, baz2]).
         ...
     :- end_object.
+```
 
 The Logtalk code is as readable as the module code, provides the same performance, and requires just one more directive, `end_object/0`, that a decent editor will type for you by expanding an object template.
 
