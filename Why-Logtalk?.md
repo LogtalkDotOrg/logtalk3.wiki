@@ -33,6 +33,11 @@ Enforcement of encapsulation
 
 Which you may able to do without iff you have strong team discipline.
 
+Strict compiler
+---------------
+
+Most Prolog compilers are permissive, silently accepting problematic code. The Logtalk compiler is strict and either rejects or warns the user of a large number of code issues.
+
 Logtalk objects subsume Prolog modules
 --------------------------------------
 
