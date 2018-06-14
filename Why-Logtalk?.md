@@ -61,6 +61,6 @@ is simply interpreted by the Logtalk compiler as:
         ...
     :- end_object.
 
-The Logtalk code it's equally readable, provides the same performance, and requires just one more directive, `end_object/0`, that a decent editor will type for you by expanding an object template.
+The Logtalk code is as readable as the module code, provides the same performance, and requires just one more directive, `end_object/0`, that a decent editor will type for you by expanding an object template.
 
 But you can't go from an object solution to a module solution easily or without significant hacking when you're taking advantage of e.g. inheritance, self/super calls, protocols, parametric objects, ... Using a more general solution is worthy by itself and orthogonal to whole programming in the small/large perspective.
