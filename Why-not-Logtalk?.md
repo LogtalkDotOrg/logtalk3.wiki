@@ -1,4 +1,4 @@
-Logtalk materializes a number of design choices that may not be ideal for some scenarios.
+Logtalk, as an alternative to the use of Prolog modules, materializes a number of design choices that may not be ideal for some scenarios.
 
 Increased startup times
 -----------------------
