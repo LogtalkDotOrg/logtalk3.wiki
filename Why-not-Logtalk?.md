@@ -1,0 +1,12 @@
+Logtalk materializes a number of design choices that may not be ideal for some scenarios.
+
+Increased startup times
+-----------------------
+
+Starting a Logtalk application requires loading both the chosen backend Prolog system and the Logtalk compiler and runtime. This necessarily increases the time it takes to start an application. This may be an issue where very fast startup times are required. Note that the Logtalk compiler and runtime can be precompiled by some Prolog systems (e.g. SWI-Prolog supports a Quick Load Format, QLF) for faster loading thus minimizing startup time (the same solution when available can be applied to a Logtalk application).
+
+Compatibility with Prolog native developer tools
+------------------------------------------------
+
+Although Logtalk provides a complete set of developer tools, it only supports selected native Prolog developer tools.
+Complex applications may require using both Logtalk and Prolog tools, demanding that the programmer learns how to be productive with a larger number of tools.
