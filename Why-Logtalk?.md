@@ -43,7 +43,7 @@ Logtalk objects subsume Prolog modules
 
 Logtalk objects *subsume* Prolog modules but the reverse is not true in general.
 
-As Prolog modules *are* objects, prototypes to be exact, any module-based solution can be easily translated into an object-based solution. So easy in fact that the Logtalk compiler does it for you (minus proprietary stuff that choke it, which varies from Prolog system to Prolog system; blame lack of standardization).
+As Prolog modules *are* objects, prototypes to be exact, most module-based solution can be easily translated into an object-based solution. So easy in fact that the Logtalk compiler does it for you (minus proprietary stuff that choke it, which varies from Prolog system to Prolog system; blame lack of standardization).
 
 ```logtalk
 :- module(foo, [bar/1, baz/2]).
