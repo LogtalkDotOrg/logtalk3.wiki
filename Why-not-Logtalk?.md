@@ -10,3 +10,8 @@ Compatibility with Prolog native developer tools
 
 Although Logtalk provides a complete set of developer tools, it only supports selected native Prolog developer tools (see [https://github.com/LogtalkDotOrg/logtalk3/wiki/Developer-Tools](https://github.com/LogtalkDotOrg/logtalk3/wiki/Developer-Tools) for details).
 Complex applications may require using both Logtalk and Prolog tools, demanding that the programmer learns how to be productive with a larger number of tools.
+
+Dynamic binding performance
+---------------------------
+
+Logtalk applications making heavy use of dynamic binding may require a backend Prolog compiler with good predicate clause indexing for best performance.
