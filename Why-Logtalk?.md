@@ -19,7 +19,7 @@ Clear distinction between declaring a predicate and defining a predicate
 
 Logtalk provides clear closed world assumption semantics. Messages and calls for declared but undefined predicates fail. Messages or calls for unknown (not declared) predicates throw an error. Note that this is a fundamental requirement for protocols/interfaces: we must be able to *declare* a predicate without necessarily *defining* it.
 
-In contrast, in most module systems it's a compiler error to try to export a predicate that is not defined. The absence of a protocol/interface concept in module systems is sometimes hacked using `include/1` directives.
+In contrast, in most module systems it's a compiler error to try to export a predicate that is not defined. The absence of a protocol/interface concept in module systems is sometimes hacked using `include/1` directives. But that leads to versioning of files instead of versioning of interfaces.
 
 Simple scope rules for all Logtalk flags
 ----------------------------------------
@@ -67,6 +67,6 @@ is simply interpreted by the Logtalk compiler as:
 :- end_object.
 ```
 
-The Logtalk code is as readable as the module code, provides the same performance, and requires just one more directive, `end_object/0`, that a decent editor will type for you by expanding an object template.
+The Logtalk code is as readable as the module code, provides the same performance, and requires just one more directive, `end_object/0`, that any decent editor will type for you by expanding an object template.
 
 But you can't go from an object solution to a module solution easily or without significant hacking when you're taking advantage of e.g. inheritance, self/super calls, protocols, parametric objects, ... Using a more general solution is worthy by itself and orthogonal to whole programming in the small/large perspective.
