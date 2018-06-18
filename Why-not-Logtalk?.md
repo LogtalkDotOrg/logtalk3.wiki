@@ -1,4 +1,4 @@
-Logtalk materializes a number of design choices that may not be ideal for some programming scenarios.
+Logtalk materializes a number of design choices that may not be ideal for some Prolog programming scenarios.
 
 Increased startup times
 -----------------------
