@@ -1,11 +1,11 @@
-Welcome to the Logtalk 3.x development wiki! Here you can browse and download the sources of the latest stable and development versions, report bugs, submit your contributions, and suggest enhancements.
+Welcome to the Logtalk 3.x development wiki! Here you can browse and clone the Logtalk source code, report bugs, submit your contributions, and suggest enhancements.
 
 Logtalk is an open source object-oriented logic programming language. The `logtalk3` git repository is the main Logtalk 3.x development repository. Visit the official [Logtalk website](http://logtalk.org/) for more information.
 
 Starting points
 ---------------
 
-Follow the instructions on the [Running Developer Versions](wiki/Running-Developer-Versions) page for downloading, installing, and running Logtalk developer versions. To follow up on the Logtalk development, subscribe to the [commits RSS feed](https://github.com/LogtalkDotOrg/logtalk3/commits/master.atom).
+Follow the instructions on the [Running Developer Versions](wiki/Running-Developer-Versions) page for downloading, installing, and running Logtalk developer versions. To follow up on the Logtalk development, subscribe to the [commits RSS feed](https://github.com/LogtalkDotOrg/logtalk3/commits/master.atom). Installers for the latest stable version can be downloaded from the official site.
 
 For reporting bugs, submitting contributions, and making enhancements requests you may use the [Issues](https://github.com/LogtalkDotOrg/logtalk3/issues) link on the right. But please check first for duplicates.
 
