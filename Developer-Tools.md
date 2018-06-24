@@ -5,6 +5,8 @@ Logtalk includes support for several text editors (providing source code editing
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding](https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding)
 
+Also provided are configuration files for versioning Logtalk projects using several version control systems (e.g. git).
+
 Logtalk make features
 ---------------------
 
