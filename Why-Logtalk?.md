@@ -21,6 +21,11 @@ Logtalk provides clear closed world assumption semantics. Messages and calls for
 
 In contrast, in most module systems it's a compiler error to try to export a predicate that is not defined. The absence of a protocol/interface concept in module systems is sometimes hacked using `include/1` directives. But that leads to versioning of files instead of versioning of interfaces.
 
+No predicate conflicts on loading
+---------------------------------
+
+Loading two or more objects that declare the same predicate as public does not create any conflicts as Logtalk does not use the concept of predicates importing/exporting found in Prolog modules. But loading two modules exporting the same predicate is a compilation error that can only be solved by either renaming one of the predicates (in module systems that happen to support such feature) or by using a `use_module/2` directive with an empty import list as second argument and resorting to explicit qualification.
+
 Simple scope rules for all Logtalk flags
 ----------------------------------------
 
