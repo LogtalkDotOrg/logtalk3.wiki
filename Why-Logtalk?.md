@@ -21,6 +21,11 @@ Logtalk provides clear closed world assumption semantics. Messages and calls for
 
 In contrast, in most module systems it's a compiler error to try to export a predicate that is not defined. The absence of a protocol/interface concept in module systems is sometimes hacked using `include/1` directives. But that leads to versioning of files instead of versioning of interfaces.
 
+Clear separation between _loading_ a file and _using_ an entity
+---------------------------------------------------------------
+
+In Logtalk, loading a file does not imply any kind of _using_relation between existing entities and the entities being loaded. But in Prolog module systems, the `use_module/1-2` directives take as first argument a specification of a file to be loaded and not a module name (which may or may not be the same as the file basename) and both load the file and import the listed predicates (in case of a `use_module/2` directive) or all exported predicates of the module being loaded (in case of a `use_module/1` directive). The `ensure_loaded/1` directive also takes a file specification as argument but, depending on the Prolog system, it either behaves as `use_module/1` directive or as a `use_module/2` directive with an empty list as second argument. The problematic of the implicit importing of the `use_module/1` directive is discussed above.
+
 No predicate conflicts on loading
 ---------------------------------
 
