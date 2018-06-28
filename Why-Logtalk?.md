@@ -51,7 +51,7 @@ Most Prolog compilers are permissive, silently accepting problematic code. The L
 Logtalk objects subsume Prolog modules
 --------------------------------------
 
-Logtalk objects *subsume* Prolog modules but the reverse is not true in general.
+Logtalk objects *subsume* Prolog modules but the reverse is not true in general. You can't go from an object solution to a module solution easily or without significant hacking when you're taking advantage of e.g. inheritance, self/super calls, protocols, or parametric objects. Using a more general solution is worthy by itself and orthogonal to whole programming in the small/large perspective.
 
 As Prolog modules *are* objects, prototypes to be exact, most module-based solution can be easily translated into an object-based solution. So easy in fact that the Logtalk compiler does it for you (minus proprietary stuff that choke it, which varies from Prolog system to Prolog system; blame lack of standardization).
 
@@ -78,5 +78,3 @@ is simply interpreted by the Logtalk compiler as:
 ```
 
 The Logtalk code is as readable as the module code, provides the same performance, and requires just one more directive, `end_object/0`, that any decent editor will type for you by expanding an object template. Note, however, that Logtalk does not use a predicate prefixing mechanism and does not provide the predicate exporting semantics found in Prolog modules. Thus, the interpretation of modules as objects is not a case of alternative syntax but results in different predicate **usage** semantics. In practice this means that by compiling a Prolog module as a Logtalk object, the exported predicates must be called either using the `::/2` message sending control construct or using an `uses/2` directive to list them as implicit messages to the object.
-
-But you can't go from an object solution to a module solution easily or without significant hacking when you're taking advantage of e.g. inheritance, self/super calls, protocols, parametric objects, ... Using a more general solution is worthy by itself and orthogonal to whole programming in the small/large perspective.
