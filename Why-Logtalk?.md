@@ -16,8 +16,8 @@ In Logtalk, implicit message sending, using `uses/2` directive to resolve the me
 
 Prolog modules, however, provide different semantics for implicit and explicit qualified calls to meta-predicates. Calling a module meta-predicate with implicit qualification (by using `use_module/1-2` directives) results in the meta-arguments being called in the meta-predicate _calling context_. But calling the same module meta-predicate using explicit qualification results in the meta-arguments being called in the meta-predicate _definition context_, not in the _calling context_.
 
-Clear distinction between declaring a predicate and defining a predicate
-------------------------------------------------------------------------
+Clear distinction between _declaring_ a predicate and _defining_ a predicate
+----------------------------------------------------------------------------
 
 Logtalk provides clear closed world assumption semantics. Messages and calls for declared but undefined predicates fail. Messages or calls for unknown (not declared) predicates throw an error. Note that this is a fundamental requirement for protocols/interfaces: we must be able to *declare* a predicate without necessarily *defining* it.
 
