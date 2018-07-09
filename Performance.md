@@ -1,6 +1,6 @@
 Logtalk is implemented as a _trans-compiler_ to Prolog. When compiling predicates, it preserves in the generated Prolog code all cases of first-argument indexing and tail-recursion. In practice, this mean that if you know how to write efficient Prolog predicates, you already know how to write Logtalk predicates.
 
-The Logtalk compiler adds an hidden execution-context argument to all entity predicates. When a predicate makes no calls to  either execution-context predicates or message-sending control constructs and is neither a meta-predicate or a coinductive predicate, the execution-context argument is simply passed around. In this case, with most backend Prolog VMs, the cost of this extra argument is null or negligible. When the execution-context argument needs to be accessed (e.g. to fetch the value of _self_ for a `::/1` call) there may be a small overhead due to the implicit unifications.
+The Logtalk compiler adds an hidden execution-context argument to all entity predicates. When a predicate makes no calls to  either execution-context predicates or message-sending control constructs and is neither a meta-predicate or a coinductive predicate, the execution-context argument is simply passed around. In this case, with most backend Prolog VMs, the cost of this extra argument is null or negligible. When the execution-context argument needs to be accessed (e.g. to fetch the value of _self_ for a `::/1` call) there may be a small inherent overhead due to the implicit unifications.
 
 Local predicate calls
 ---------------------
