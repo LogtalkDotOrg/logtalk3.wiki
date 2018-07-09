@@ -3,12 +3,12 @@ Logtalk is implemented as a _trans-compiler_ to Prolog. When compiling predicate
 Local predicate calls
 ---------------------
 
-Local calls to object (or category) predicates have zero overhead, as expected, compared with local Prolog calls.
+Local calls to object (or category) predicates have zero overhead in terms of number of inferences, as expected, compared with local Prolog calls.
 
 Calls to imported or inherited predicates
 -----------------------------------------
 
-Assuming the `optimize` flag is turned on, `^^/1` calls have zero overhead.
+Assuming the `optimize` flag is turned on, `^^/1` calls have zero overhead in terms of number of inferences.
 
 Calls to module predicates
 --------------------------
