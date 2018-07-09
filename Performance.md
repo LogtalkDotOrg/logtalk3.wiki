@@ -8,7 +8,7 @@ Local calls to object (or category) predicates have zero overhead in terms of nu
 Calls to imported or inherited predicates
 -----------------------------------------
 
-Assuming the `optimize` flag is turned on, `^^/1` calls have zero overhead in terms of number of inferences.
+Assuming the `optimize` flag is turned on and a static predicate, `^^/1` calls have zero overhead in terms of number of inferences.
 
 Calls to module predicates
 --------------------------
