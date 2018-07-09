@@ -13,7 +13,7 @@ Assuming the `optimize` flag is turned on, `^^/1` calls have zero overhead in te
 Calls to module predicates
 --------------------------
 
-Local calls from an object (or category) to a module predicate have zero overhead.
+Local calls from an object (or category) to a module predicate have zero overhead (assuming both the module and the predicate are bound at compile time).
 
 Messages
 --------
