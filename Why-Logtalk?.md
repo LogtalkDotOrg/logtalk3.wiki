@@ -23,7 +23,7 @@ Logtalk provides clear closed world assumption semantics. Messages or calls for 
 
 In contrast, in module systems it's either a compiler error to try to export a predicate that is not defined or a predicate existence error to try to call an exported predicate that is not defined. The absence of a protocol/interface concept in module systems is sometimes hacked using `include/1` directives. But that leads to versioning of files instead of versioning of interfaces and does not provide a solution that allows two or more modules to implement the same interface as discussed above.
 
-Note that modules are a _predicate prefixing_ solution and thus any call to a module predicate requires it to be defined in the module that is implicit or explicit in the call. There is no predicate _lookup_ that would allow to verify that a predicate is _declared_ prior to calling it.
+Note that modules are a _predicate prefixing_ solution and thus any call to a module predicate requires it to be defined in the module that is implicit or explicit in the call (otherwise a predicate existence error is generated). There is no predicate _lookup_ that would allow to verify that a predicate is _declared_ prior to calling it.
 
 Clear separation between _loading_ a file and _using_ an entity
 ---------------------------------------------------------------
