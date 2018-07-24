@@ -1,4 +1,4 @@
-Logtalk is designed to _extend_ Prolog, not to replace it. It provides, however, an alternative for Prolog modules. Logtalk also fixes some murky semantics found in Prolog and improves some it its key mechanisms. Note that all advantages described next _coexist_ with Prolog. I.e. Logtalk acts strictly as an _add-on_. It does not patch or modify Prolog own built-in features.
+Logtalk is designed to _extend_ Prolog, not to replace it. It provides, however, an alternative for Prolog modules, subsuming their functionality. Logtalk also fixes some murky semantics found in Prolog and improves some it its key mechanisms. Note that all advantages described next _coexist_ with Prolog. I.e. Logtalk acts strictly as an _add-on_. It does not patch or modify Prolog own built-in features.
 
 Separation between interface and implementation
 -----------------------------------------------
