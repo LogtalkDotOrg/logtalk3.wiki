@@ -8,7 +8,7 @@ Starting a Logtalk application requires loading both the chosen backend Prolog s
 Increased application compilation times
 ---------------------------------------
 
-Currently, Logtalk is implemented as a trans-compiler to Prolog. This means that a Logtalk source file is compiled into an intermediate Prolog source file that in turn is compiled using the chosen backend Prolog compiler, thus potentially increasing application compilation times compared with a Prolog only solution. That said, a portable make tool is provided to limit source file recompilation to only changed files helping minimizing compilation time during development.
+Currently, Logtalk is implemented as a trans-compiler to Prolog. This means that a Logtalk source file is compiled into an intermediate Prolog source file that in turn is compiled using the chosen backend Prolog compiler, thus potentially increasing application compilation times compared with a Prolog only solution. That said, a portable _make_ tool is provided to limit source file recompilation to only changed files helping minimizing compilation time during development.
 
 Compatibility with Prolog native developer tools
 ------------------------------------------------
