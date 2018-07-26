@@ -93,7 +93,7 @@ The Logtalk code is as readable as the module code, provides the same performanc
 Portability
 -----------
 
-Logtalk currently supports 12 backend Prolog systems. It can support any Prolog system that complies with official and de facto standards. Its libraries and tools are portable.
+Logtalk is written in highly portable code and currently supports 12 backend Prolog systems. It can support any Prolog system that complies with official and de facto standards. Logtalk libraries and developer tools are also portable.
 
 In contrast, the ISO Prolog standard for modules is ignored (for sound reasons) by Prolog implementers. Prolog systems implementing a module system have significant differences that preclude portability. A few examples:
 
