@@ -1,4 +1,4 @@
-Logtalk is designed to _extend_ Prolog, not to replace it. It provides, however, an alternative for Prolog modules, subsuming their functionality. By Prolog modules we assume here the de facto standard module system introduced by Quintus Prolog and adapted by most of the Prolog systems that provide an implementation of modules. Although Prolog systems adapted the original module system introducing proprietary variations (and consequent portability issues), the fundamental characteristics remain:
+Logtalk is designed to _extend_ Prolog, not to replace it. It provides, however, an alternative for Prolog modules, subsuming their functionality. By Prolog modules we assume here the de facto standard module system introduced by Quintus Prolog and adapted by most of the Prolog systems that provide an implementation of modules. Although Prolog systems adapted the original module system introducing several proprietary variations (and consequent severe portability issues), the fundamental characteristics remain:
 
 * Modules are a _predicate prefixing_ mechanism
 * Reuse is based on _import/export_ semantics 
@@ -89,3 +89,16 @@ is simply interpreted by the Logtalk compiler as:
 ```
 
 The Logtalk code is as readable as the module code, provides the same performance, and requires just one more directive, `end_object/0`, that any decent editor will type for you by expanding an object template. Note, however, that Logtalk does not use a predicate prefixing mechanism and does not provide the predicate exporting semantics found in Prolog modules. Thus, the interpretation of modules as objects is not a case of alternative syntax but results in different predicate **usage** semantics: by compiling a Prolog module as a Logtalk object, the exported predicates become public predicates that must be called either using the `::/2` message sending control construct or using an `uses/2` directive to list them as implicit messages to the object.
+
+Portability
+-----------
+
+Logtalk currently supports 12 backend Prolog systems. It can support any Prolog system that complies with official and de facto standards. Its libraries and tools are portable.
+
+In contrast, the ISO Prolog standard for modules is ignored (for sound reasons) by Prolog implementers. Prolog systems implementing a module system have significant differences that preclude portability. A few examples:
+
+* ECLiPSe - no `module/2` directive
+* SICStus Prolog and XSB - no `reexport/1-2` directives
+* ISO standard - no `use_module/1-2` directives
+* SWI-Prolog - operators are local to modules
+* SICStus Prolog - operators are global
