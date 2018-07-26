@@ -102,3 +102,5 @@ In contrast, the ISO Prolog standard for modules is ignored (for sound reasons) 
 * ISO standard - no `use_module/1-2` directives
 * SWI-Prolog - operators are local to modules
 * SICStus Prolog - operators are global
+* XSB - atom-based module system
+* ECLiPSe, SICStus Prolog, SWI-Prolog, YAP - predicate-based module system
