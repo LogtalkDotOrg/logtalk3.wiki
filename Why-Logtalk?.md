@@ -95,7 +95,7 @@ Portability
 
 Logtalk is written in highly portable code and currently supports 12 backend Prolog systems. It can support any Prolog system that complies with official and de facto standards. Logtalk libraries and developer tools are also portable.
 
-In contrast, the ISO Prolog standard for modules is ignored (for sound reasons) by Prolog implementers. Prolog systems implementing a module system have significant differences that preclude portability. A few examples:
+In contrast, the ISO Prolog standard for modules is ignored (for sound reasons) by Prolog implementers. Worse, Prolog systems implementing a module system have significant differences that hinder portability. A few examples:
 
 * ECLiPSe - no `module/2` directive
 * SICStus Prolog and XSB - no `reexport/1-2` directives
