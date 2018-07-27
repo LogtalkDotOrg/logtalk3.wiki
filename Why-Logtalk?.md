@@ -124,7 +124,7 @@ In contrast, the ISO Prolog standard for modules is ignored (for sound reasons) 
 Key mechanisms
 --------------
 
-Logtalk provides (fully portable) implementations of key mechanisms to all supported backend Prolog compilers:
+Logtalk provides (fully portable) implementations of key mechanisms to all supported backend Prolog compilers. These include:
 
 * Conditional compilation directives
 * Term-expansion
