@@ -78,7 +78,7 @@ Additional checks are provided by the `make` and `dead_code_scanner` tools.
 Logtalk objects subsume Prolog modules
 --------------------------------------
 
-Logtalk objects *subsume* Prolog modules but the reverse is not true in general. You can't go from an object solution to a module solution easily or without significant hacking when you're taking advantage of e.g. inheritance, self/super calls, protocols, or parametric objects. Using a more general solution is worthy by itself and orthogonal to whole programming in the small/large perspective.
+Logtalk objects *subsume* Prolog modules but the reverse is not true in general. You can't go from an object solution to a module solution easily or without significant hacking when you're taking advantage of e.g. inheritance, self/super calls, protocols, or parametric objects. Using a more general solution is worthy by itself and orthogonal to the programming in the small/large perspective.
 
 As Prolog modules *are* objects, prototypes to be exact, most module-based solution can be easily translated into an object-based solution. So easy in fact that the Logtalk compiler does it for you (minus proprietary stuff that choke it, which varies from Prolog system to Prolog system; blame lack of standardization).
 
@@ -120,3 +120,21 @@ In contrast, the ISO Prolog standard for modules is ignored (for sound reasons) 
 * SICStus Prolog - operators are global
 * XSB - atom-based module system
 * ECLiPSe, SICStus Prolog, SWI-Prolog, YAP - predicate-based module system
+
+Key mechanisms
+--------------
+
+Logtalk provides (fully portable) implementations of key mechanisms to all supported backend Prolog compilers:
+
+* Conditional compilation directives
+* Term-expansion
+* Message printing
+* Question asking
+
+Conditional compilation directives are found nowadays in most Prolog systems although some implementations are buggy, including in some high profile systems, if you need more than the very basic usage.
+
+The term-expansion mechanism can be traced back to Quintus Prolog. Nevertheless, it is only found in some of the supported systems but with proprietary variations that hinder portability. The Logtalk implementation, besides being portable and working the same in all supported systems, provides improved functionality that subsumes most existing implementations and allows fine control of expansion pipelines.
+
+The message printing mechanism can also be traced back to Quintus Prolog. But it is only supported by some Prolog systems. The Logtalk implementation extends the original implementation by introducing a _component_ argument that allows easy filtering of messages per component in large applications and helps avoiding message term conflicts between components. It also provides support for _meta messages_ avoiding the need of defining grammar rules for translating each and every message as in the original implementation.
+
+The question asking mechanism is the dual of the message printing mechanism. It allows abstracting asking questions to a user in the same way that the message printing mechanism abstracts printing messages to the user. It is an uncommon mechanism. But it facilitates abstracting applications input/output interfaces while also allowing common requested features such as logging to be plugged in.
