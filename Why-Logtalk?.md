@@ -45,7 +45,7 @@ Loading two or more objects that declare the same predicate as public does not c
 Predicate names are not owned by objects
 ----------------------------------------
 
-The same predicate name can be a public predicate of any number of objects. This means that object interfaces can use the best possible predicate names. In contrast, current practice with Prolog modules is that exported predicates should never conflict. But this is not scalable and results with different vocabulary being used for otherwise similar module interfaces. As an example, `member/2` is a predicate usually exported by a `lists` module. But `member/2` is also a good name for e.g. modules representing sets or trees. But the emphasis in implicit qualification using `use_module/1` directives effectively prevents using the `member/2` predicate name for anything other than lists.
+The same predicate name can be a public predicate of any number of objects. This means that object interfaces can use the best possible predicate names, simplifying and minimizing protocols vocabulary, making APIs easy to learn. In contrast, current practice with Prolog modules is that exported predicates should never conflict. But this is not scalable and results with different vocabulary being used for otherwise similar module interfaces. As an example, `member/2` is a predicate usually exported by a `lists` module. But `member/2` is also a good name for e.g. modules representing sets or trees. But the emphasis in implicit qualification using `use_module/1` directives effectively prevents using the `member/2` predicate name for anything other than lists.
 
 Simple scope rules for all Logtalk flags
 ----------------------------------------
