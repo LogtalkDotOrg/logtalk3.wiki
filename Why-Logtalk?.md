@@ -4,7 +4,7 @@ Logtalk is designed to _extend_ Prolog, not to replace it. It provides, however,
 * Based on a _predicate prefixing_ mechanism
 * Reuse based on _import/export_ semantics
 
-These fundamental characteristics make module systems relatively simple to implement but also effectively prevent extending them to provide several key features present in Logtalk and described here that support an extended set of code encapsulation and reuse scenarios.
+These fundamental characteristics make module systems relatively simple to implement but also effectively prevent extending them to provide several key features present in Logtalk and described here that support a wide range of code encapsulation and reuse scenarios typically found in complex applications.
 
 Logtalk also fixes some murky semantics found in Prolog and improves some it its key mechanisms. Note that all advantages described next _coexist_ with Prolog. I.e. Logtalk acts strictly as an _add-on_. It does not patch or modify Prolog own built-in features.
 
