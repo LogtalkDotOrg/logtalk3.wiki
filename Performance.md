@@ -37,6 +37,11 @@ Inlining
 
 When the `optimize` flag is turned on, the Logtalk compiler performs inlining of predicate calls whenever possible. This includes calls to built-in predicates such as `once/1`, `ignore/1`, and `phrase/2-3` but also calls to Prolog predicates that are either built-in, foreign, or defined in a module (including `user`). Inlining notably allows wrapping module or foreign predicates using an object without introducing any overhead.
 
+Generated code simplification and optimizations
+-----------------------------------------------
+
+When the `optimize` flag is turned on, the Logtalk compiler simplifies and optimizes generated clauses (including those resulting from the compilation of grammar rules), by flattening conjunctions, folding left unifications, and removing redundant calls to `true/0`.
+
 Other considerations
 --------------------
 
