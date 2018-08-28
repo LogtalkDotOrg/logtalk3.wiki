@@ -32,6 +32,11 @@ The dynamic binding caches assume the used backend Prolog compiler does indexing
 
 Note that messages to _self_ (`::/1` calls) always use dynamic binding as the object that receives the message is only know at runtime.
 
+Inlining
+--------
+
+When the `optimize` flag is turned on, the Logtalk compiler performs inlining of predicate calls whenever possible. This includes calls to built-in predicates such as `once/1`, `ignore/1`, and `phrase/2-3` but also calls to Prolog predicates that are either built-in, foreign, or defined in a module (including `user`). Inlining notably allows wrapping module or foreign predicates using an object without introducing any overhead.
+
 Other considerations
 --------------------
 
