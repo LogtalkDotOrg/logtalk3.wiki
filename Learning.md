@@ -1,0 +1,36 @@
+Logtalk is a programming language that extends and subsumes Prolog. Thus, a good knowledge of Prolog paves the way for a quick learning of Logtalk programming. Basic knowledge of object-oriented programming also helps, specially if from a generalized, first principles, approach. It is highly recommended that you start with the tutorial available at:
+
+[Learn X in Y minutes Where X=Logtalk](https://learnxinyminutes.com/docs/logtalk/)
+
+Note that the Logtalk distribution includes both HTML and PDF versions of the user manual and the reference manual. API documentation is also included. It can also be browsed at:
+
+[Logtalk documentation resources](https://logtalk.org/documentation.html)
+
+The Logtalk distribution also includes a large number of well documented programming examples that introduce most of the language features. All examples include a `NOTES.md` file with a description and a `SCRIPT.txt` file with sample queries for you top try. Being programming examples, it is expected that you run them side-by-side with the source code open in your favorite editor. Follows a suggested order for playing with the examples:
+
+Basic concepts examples
+-----------------------
+
+* `hello_world` - mandatory example; can't be avoided
+* `scopes` - learn about predicate scopes
+* `self_messages` - learn how to use messages to self to call redefined predicates
+* `super_calls` - learn how to use super calls to specialize inherited predicates
+* `prototypes` - learn about the concept of prototypes
+* `shapes` - learn about the differences between class and prototype hierarchies
+* `inheritance` - learn more about inheritance
+* `family` - no self respecting logic programming example can do without a family relations example
+
+Next a break after playing with the above examples? Have fun with the following ones:
+
+* `adventure` - text-based adventure games; beware of the monsters!
+* `puzzles` - logical puzzles
+
+Happy about your progress? Celebrate with:
+
+* `bottles` - sing along!
+
+At this point, you should have a good understanding of the basics of Logtalk programming. But there are many more examples for you to play with. We suggest that you look into the examples summary and choose the next ones according to your interests:
+
+[Logtalk examples index](https://github.com/LogtalkDotOrg/logtalk3/blob/master/examples/NOTES.md)
+
+Enjoy and remember: the [Logtalk discussion forums](http://forums.logtalk.org/) and the [Logtalk chat room](https://gitter.im/LogtalkDotOrg/logtalk3) are at your disposable. Don't be a stranger. 
