@@ -29,6 +29,11 @@ The Logtalk compiler does extended lint checks. Trouble understanding compiler o
 
 * `errors` - learn about compiler errors and warnings
 
+Want to learn about parametric objects (and categories)? See the following examples:
+
+* `parametric`
+* `proxies`
+
 Happy about your progress? Celebrate with:
 
 * `bottles` - sing along!
