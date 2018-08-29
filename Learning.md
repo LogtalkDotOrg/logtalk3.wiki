@@ -56,6 +56,7 @@ But Logtalk is a _declarative_ language supporting all those features that drive
 * `metainterpreters`
 * `metapredicates`
 * `lambdas`
+* `searching`
 * `coinduction`
 * `engines`
 * `tabling`
