@@ -58,6 +58,7 @@ But Logtalk is a _declarative_ language supporting all those features that drive
 * `lambdas`
 * `searching`
 * `coinduction`
+* `constraints`
 * `engines`
 * `tabling`
 
