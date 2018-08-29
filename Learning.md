@@ -33,6 +33,21 @@ Want to learn about parametric objects (and categories)? See the following examp
 
 * `parametric`
 * `proxies`
+* `symdiff`
+
+Logtalk support for _composition_ using categories provides an alternative to _inheritance_. A good example is:
+
+* `points`
+
+Looking for how to express traditional OOP class concepts from other languages in Logtalk? See:
+
+* `roots`
+* `metaclasses`
+* `classmethods`
+* `classvars`
+* `instmethods`
+* `instvars`
+* `people`
 
 Happy about your progress? Celebrate with:
 
