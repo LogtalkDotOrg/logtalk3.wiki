@@ -40,7 +40,7 @@ When the `optimize` flag is turned on, the Logtalk compiler performs inlining of
 Generated code simplification and optimizations
 -----------------------------------------------
 
-When the `optimize` flag is turned on, the Logtalk compiler simplifies and optimizes generated clauses (including those resulting from the compilation of grammar rules), by flattening conjunctions, folding left unifications, and removing redundant calls to `true/0`.
+When the `optimize` flag is turned on, the Logtalk compiler simplifies and optimizes generated clauses (including those resulting from the compilation of grammar rules), by flattening conjunctions, folding left unifications (e.g. those generated as a generated as a by-product of the compilation of grammar rules), and removing redundant calls to `true/0`.
 
 Other considerations
 --------------------
