@@ -35,9 +35,10 @@ Want to learn about parametric objects (and categories)? See the following examp
 * `proxies`
 * `symdiff`
 
-Logtalk support for _composition_ using categories provides an alternative to _inheritance_. A good example is:
+Logtalk support for _composition_ using categories provides an alternative to _inheritance_. Two good example is:
 
 * `points`
+* `polygons`
 
 Looking for how to express traditional OOP class concepts from other languages in Logtalk? See:
 
@@ -48,6 +49,16 @@ Looking for how to express traditional OOP class concepts from other languages i
 * `instmethods`
 * `instvars`
 * `people`
+
+But Logtalk is a _declarative_ language supporting all those features that drive people to logic programming. Some good examples are:
+
+* `dcgs`
+* `metainterpreters`
+* `metapredicates`
+* `lambdas`
+* `coinduction`
+* `engines`
+* `tabling`
 
 Happy about your progress? Celebrate with:
 
