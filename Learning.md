@@ -25,6 +25,10 @@ Next a break after playing with the above examples? Have fun with the following 
 * `adventure` - text-based adventure games; beware of the monsters!
 * `puzzles` - logical puzzles
 
+The Logtalk compiler does extended lint checks. Trouble understanding compiler output? Want to learn more about compilation errors and warnings? There's an example for that:
+
+* `errors` - learn about compiler errors and warnings
+
 Happy about your progress? Celebrate with:
 
 * `bottles` - sing along!
