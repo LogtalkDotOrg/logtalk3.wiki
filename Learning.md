@@ -17,6 +17,8 @@ Examples recommended walkthrough
 * `super_calls` - learn how to use super calls to specialize inherited predicates
 * `elephants` - learn about the concept of prototypes
 * `prototypes` - another example on prototypes
+* `protocols` - learn how to define and use protocols
+* `categories` - learn how to define and use categories
 * `shapes` - learn about the differences between class and prototype hierarchies
 * `inheritance` - learn more about inheritance
 * `family` - no self respecting logic programming example can do without a family relations example
