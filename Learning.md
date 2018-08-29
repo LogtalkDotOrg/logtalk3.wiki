@@ -15,7 +15,8 @@ Examples recommended walkthrough
 * `scopes` - learn about predicate scopes
 * `self_messages` - learn how to use messages to self to call redefined predicates
 * `super_calls` - learn how to use super calls to specialize inherited predicates
-* `prototypes` - learn about the concept of prototypes
+* `elephants` - learn about the concept of prototypes
+* `prototypes` - another example on prototypes
 * `shapes` - learn about the differences between class and prototype hierarchies
 * `inheritance` - learn more about inheritance
 * `family` - no self respecting logic programming example can do without a family relations example
