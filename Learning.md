@@ -35,7 +35,7 @@ Want to learn about parametric objects (and categories)? See the following examp
 * `proxies`
 * `symdiff`
 
-Logtalk support for _composition_ using categories provides an alternative to _inheritance_. Two good example is:
+Logtalk support for _composition_ using categories provides an alternative to _inheritance_. Two good examples are:
 
 * `points`
 * `polygons`
