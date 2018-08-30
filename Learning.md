@@ -43,7 +43,7 @@ Logtalk support for _composition_ using categories provides an alternative to _i
 * `points`
 * `polygons`
 
-Another distinctive Logtalk feature is the support for _event-driven programing. Some illustrative examples are:
+Another distinctive Logtalk feature is the support for _event-driven programing_. Some illustrative examples are:
 
 * `profiling`
 * `blocks`
