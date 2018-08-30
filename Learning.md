@@ -47,7 +47,6 @@ Another distinctive Logtalk feature is the support for _event-driven programing_
 
 * `profiling`
 * `blocks`
-* `searching`
 
 Looking for how to express traditional OOP class concepts from other languages in Logtalk? See:
 
