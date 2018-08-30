@@ -71,7 +71,12 @@ But Logtalk is a _declarative_ language supporting all those features that drive
 * `engines`
 * `tabling`
 
-Happy about your progress? Celebrate with:
+Looking for extending Logtalk with your constructs? Logtalk supports a term-expansion mechanism (aka as macros):
+
+* `hooks`
+* `wrappers`
+
+Happy about your progress? Time to celebrate with:
 
 * `bottles` - sing along!
 
