@@ -18,6 +18,7 @@ Examples recommended walkthrough
 * `elephants` - learn about the concept of prototypes
 * `prototypes` - another example on prototypes
 * `planets` - learn how to define and use protocols and categories
+* `carengines` - learn more about categories
 * `shapes` - learn about the differences between class and prototype hierarchies
 * `inheritance` - learn more about inheritance
 * `family` - no self respecting logic programming example can do without a family relations example
