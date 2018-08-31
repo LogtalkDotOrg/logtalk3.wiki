@@ -12,6 +12,7 @@ Examples recommended walkthrough
 --------------------------------
 
 * `hello_world` - mandatory example; can't be avoided
+* `roles` - learn about the different roles that an object can play
 * `scopes` - learn about predicate scopes
 * `self_messages` - learn how to use messages to self to call redefined predicates
 * `super_calls` - learn how to use super calls to specialize inherited predicates
