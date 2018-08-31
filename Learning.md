@@ -35,6 +35,7 @@ The Logtalk compiler does extended lint checks. Trouble understanding compiler o
 Want to learn about parametric objects (and categories)? See the following examples:
 
 * `parametric`
+* `parvars`
 * `proxies`
 * `symdiff`
 
