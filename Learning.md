@@ -116,6 +116,8 @@ How do Logtalk arrived to this solution? Let's recompile the example in _debug_ 
 true.
 ```
 
+The `{+d}` goal is a top-level shortcut for the [`logtalk_make/1`](https://logtalk.org/manuals/refman/predicates/logtalk_make_1.html) predicate. There are also handy shortcuts for [compiling and loading](https://logtalk.org/manuals/refman/predicates/logtalk_load_1.html) source files.
+
 We also need to load the debugger (hint: you can load the debugger and other tools automatically at startup by defining a default [settings file](https://github.com/LogtalkDotOrg/logtalk3/tree/master/settings-sample.lgt)):
 
 ```
@@ -126,7 +128,10 @@ We also need to load the debugger (hint: you can load the debugger and other too
 % [ /Users/pmoura/logtalk/tools/debugger/loader.lgt loaded ]
 % (0 warnings)
 true.
+```
+We can now trace the query:
 
+```
 ?- debugger::trace.
    Debugger switched on: tracing everything for all objects compiled in debug mode.
 true.
