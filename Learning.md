@@ -6,7 +6,7 @@ Note that the Logtalk distribution includes both HTML and PDF versions of the us
 
 [Logtalk documentation resources](https://logtalk.org/documentation.html)
 
-The Logtalk distribution also includes a large number of well documented programming examples that introduce most of the language features. All examples include a `NOTES.md` file with a description and a `SCRIPT.txt` file with sample queries for you top try. Being programming examples, it is expected that you run them side-by-side with the source code open in your [favorite editor](https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding). Follows a suggested order for playing with the examples:
+The Logtalk distribution also includes a large number of well documented programming examples that introduce most of the language features. All examples include a `NOTES.md` file with a description and a `SCRIPT.txt` file with sample queries for you to try. Being programming examples, it is expected that you run them side-by-side with the source code open in your [favorite editor](https://github.com/LogtalkDotOrg/logtalk3/tree/master/coding). Follows a suggested order for playing with the examples:
 
 Examples recommended walkthrough
 --------------------------------
