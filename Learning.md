@@ -86,16 +86,20 @@ Running examples in the debugger
 
 Running an example query using the debugger can sometimes help understand the inference process. An example session, using the `planets` example:
 
-```logtalk
+```
 ?- {planets(loader)}.
 % [ /Users/pmoura/logtalk/examples/planets/planets.lgt loaded ]
 % [ /Users/pmoura/logtalk/examples/planets/loader.lgt loaded ]
-% (0 warnings)``
+% (0 warnings)
 true.
 
 ?- mars::weight(m2, W2).
 W2 = 14.88304.
+```
 
+How do Logtalk arrived to this solution? Let's recompile the example in _debug_ mode:
+
+```
 ?- {+d}.
 % Reloading files in debug mode
 % Redefining protocol physical_properties
@@ -110,7 +114,11 @@ W2 = 14.88304.
 % Reloaded all Logtalk source files modified or that required
 % recompilation due to a change to the compilation mode
 true.
+```
 
+We also need to load the debugger (hint: you can load the debugger and other tools automatically at startup by defining a default [settings file](https://github.com/LogtalkDotOrg/logtalk3/tree/master/settings-sample.lgt)):
+
+```
 ?- {debugger(loader)}.
 % [ /Users/pmoura/logtalk/tools/debugger/debuggerp.lgt loaded ]
 % [ /Users/pmoura/logtalk/tools/debugger/debugger.lgt loaded ]
