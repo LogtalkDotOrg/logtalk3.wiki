@@ -81,6 +81,81 @@ Happy about your progress? Time to celebrate with:
 
 * `bottles` - sing along!
 
+Running examples in the debugger
+--------------------------------
+
+Running an example query using the debugger can sometimes help understand the inference process. An example session, using the `planets` example:
+
+```logtalk
+?- {planets(loader)}.
+% [ /Users/pmoura/logtalk/examples/planets/planets.lgt loaded ]
+% [ /Users/pmoura/logtalk/examples/planets/loader.lgt loaded ]
+% (0 warnings)``
+true.
+
+?- mars::weight(m2, W2).
+W2 = 14.88304.
+
+?- {+d}.
+% Reloading files in debug mode
+% Redefining protocol physical_properties
+% Redefining category planet
+% Redefining object m1
+% Redefining object m2
+% Redefining object earth
+% Redefining object mars
+% [ /Users/pmoura/logtalk/examples/planets/planets.lgt reloaded ]
+% [ /Users/pmoura/logtalk/examples/planets/loader.lgt reloaded ]
+% (0 warnings)
+% Reloaded all Logtalk source files modified or that required
+% recompilation due to a change to the compilation mode
+true.
+
+?- {debugger(loader)}.
+% [ /Users/pmoura/logtalk/tools/debugger/debuggerp.lgt loaded ]
+% [ /Users/pmoura/logtalk/tools/debugger/debugger.lgt loaded ]
+% [ /Users/pmoura/logtalk/tools/debugger/debugger_messages.lgt loaded ]
+% [ /Users/pmoura/logtalk/tools/debugger/loader.lgt loaded ]
+% (0 warnings)
+true.
+
+?- debugger::trace.
+   Debugger switched on: tracing everything for all objects compiled in debug mode.
+true.
+
+?- mars::weight(m2, W2).
+   Call: (7) weight(m2,_994) ? 
+   Rule: (7) weight(m2,_994) ? x
+     Entity:            planet
+     Sender:            user
+     This:              mars
+     Self:              mars
+     Meta-call context: []
+     Coinduction stack: []
+   Rule: (7) weight(m2,_994) ? 
+   Call: (8) m2::mass(_2040) ? 
+   Call: (9) mass(_2040) ? 
+   Fact: (9) mass(4) ? 
+   Exit: (9) mass(4) ? 
+   Exit: (8) m2::mass(4) ? 
+   Call: (10) ::gravitational_acceleration(_4208) ? 
+   Call: (11) gravitational_acceleration(_4208) ? 
+   Fact: (11) gravitational_acceleration(3.72076) ? x
+     Entity:            mars
+     Sender:            mars
+     This:              mars
+     Self:              mars
+     Meta-call context: []
+     Coinduction stack: []
+   Fact: (11) gravitational_acceleration(3.72076) ? 
+   Exit: (11) gravitational_acceleration(3.72076) ? 
+   Exit: (10) ::gravitational_acceleration(3.72076) ? 
+   Call: (12) _994 is 4*3.72076 ? 
+   Exit: (12) 14.88304 is 4*3.72076 ? 
+   Exit: (7) weight(m2,14.88304) ? 
+W2 = 14.88304.
+```
+
 At this point, you should have a good understanding of the basics of Logtalk programming. But there are more features to explore and many more examples for you to play with. We suggest that you look into the [examples summary](https://github.com/LogtalkDotOrg/logtalk3/blob/master/examples/NOTES.md) and choose the next ones according to your interests.
 
 Enjoy and remember: the [Logtalk discussion forums](http://forums.logtalk.org/) and the [Logtalk chat room](https://gitter.im/LogtalkDotOrg/logtalk3) are at your disposable. Don't be a stranger. 
