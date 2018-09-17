@@ -81,8 +81,8 @@ Happy about your progress? Time to celebrate with:
 
 * `bottles` - sing along!
 
-Running examples in the debugger
---------------------------------
+Running example queries in the debugger
+---------------------------------------
 
 Running an example query using the debugger can sometimes help understand the inference process. An example session, using the `planets` example:
 
