@@ -108,7 +108,8 @@ This information is made available for tools such as lgtdoc using the reflection
 
 An example of API documentation in HTML format using the Logtalk iso8601 library: https://logtalk.org/library/iso8601_0.html
 
-An extended example using the Logtalk core, library, and tools API documentation in HTML format illustrating the generated indexes: https://logtalk.org/library/index.html
+An extended example using the Logtalk core, library, and tools API documentation in HTML format illustrating the generated indexes:
+https://logtalk.org/library/index.html
 
 Logtalk diagram tools
 ---------------------
