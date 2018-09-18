@@ -64,13 +64,24 @@ This tool detects *likely* dead code in Logtalk entities and in Prolog modules c
 Logtalk debugger
 ----------------
 
-Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *procedure box model* found on most Prolog compilers:
+Logtalk includes a source-level `debugger` tool, which implements an enhanced version of *procedure box model* found on most Prolog compilers supporting:
 
-[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger/NOTES.md)
+* Classic call, exit, redo, fail ports
+* Exception port
+* Fact and rule unification ports
+* Predicate spy points
+* Context spy points
+* Breakpoints (aka line number spy points)
+* Extended set of debugging commands at leashed ports
 
-This debugger supports not only traditional predicate spy points but also line number spy points and context spy points:
+For details, see: [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/debugger/NOTES.md)
 
-[http://logtalk.org/manuals/userman/programming.html#programming_debugging](http://logtalk.org/manuals/userman/programming.html#programming_debugging)
+For information on debugging, see: [http://logtalk.org/manuals/userman/programming.html#programming_debugging](http://logtalk.org/manuals/userman/programming.html#programming_debugging)
+
+Related, Logtalk provides a debugging control construct for calling and testing local object predicates. For details, see:
+https://logtalk.org/manuals/refman/control/context_switch_2.html
+
+The Logtalk message printing mechanism also supports a set of predefined meta messages that are handy for debugging. For details, see the remarks section at: https://logtalk.org/library/logtalk_0.html
 
 Logtalk port profiler
 ---------------------
