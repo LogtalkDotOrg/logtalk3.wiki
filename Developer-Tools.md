@@ -93,6 +93,23 @@ Logtalk includes a source documenting tool, `lgtdoc`, which uses reflection to e
 
 The tool includes ready to use scripts and stylesheets to convert the generated XML documenting files to e.g. Markdown, (X)HTML, and PDF.
 
+Logtalk documenting directives allows the programmer to represent extensive API information on entities and their predicates including:
+
+* Entity authors, change date, version, description, and general remarks
+* Parametric entity parameter names and descriptions
+* Entity compilation flags
+* Entity user-defined keys
+* Predicate description
+* Predicate argument types and instantiation modes
+* Predicate exceptions and usage examples
+* Predicate user-defined keys
+
+This information is made available for tools such as lgtdoc using the reflection API.
+
+An example of API documentation in HTML format using the Logtalk iso8601 library: https://logtalk.org/library/iso8601_0.html
+
+An extended example using the Logtalk core, library, and tools API documentation in HTML format illustrating the generated indexes: https://logtalk.org/library/index.html
+
 Logtalk diagram tools
 ---------------------
 
