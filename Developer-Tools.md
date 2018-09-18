@@ -80,7 +80,9 @@ number of times each port is traversed during the execution of queries:
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/ports/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/ports/NOTES.md)
 
-This tool can be used for performance analysis, helping to detect e.g. unwanted non-determinism and predicate calls that always fail.
+This tool can be used for performance analysis, helping to detect e.g. unwanted non-determinism and predicate calls that always fail. For an usage example, see:
+
+https://forums.logtalk.org/viewtopic.php?f=21&t=240
 
 Logtalk documenting tool
 ------------------------
