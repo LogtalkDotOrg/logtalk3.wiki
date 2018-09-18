@@ -159,11 +159,37 @@ A simple tool for automating (re)generating documentation for a project. It allo
 Logtalk unit testing tool
 -------------------------
 
-Logtalk includes a unit test tool, `lgtunit`, which supports several dialects for writing unit tests with optional full code coverage analysis:
+Logtalk includes a unit test tool, `lgtunit`, that can be used to test both Logtalk and Prolog code and provides an extensive set of features including:
 
-[https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md)
+* Multiple test dialects
+* User-defined test dialects
+* QuickCheck support
+* Code coverage reports (at the predicate clause level; supports links to selected source code hosting providers)
+* Test assertions (for easier debugging of failed tests)
+* Support for testing input/output predicates
+* Support for suppressing irrelevant text/binary output by the code under testing
+* Predicate determinism testing
+* Benchmarking support
+* Approximate float comparison support
+* Test set and per test annotations
+* Parametrised unit tests
+* Testing automation script (supports CI servers)
+* TAP and xUnit test reports
+* Test set condition, setup, and cleanup goals
+* Per test condition, setup, and cleanup goals
+* Support for test subsets (with generation of a single code coverage report)
+* Make tool integration
 
-Other highlights include support for testing automation, test set timeout options, determinism tests, testing of input/output predicates, and QuickCheck. Support is also provided for writing test results in TAP (Test Anything Protocol) and xUnit XML formats for use with continuous integration servers. 
+A code coverage report example (for the diagrams tool):
+https://logtalk.org/diagrams/coverage_report.html
+
+An example of using this tool for testing Prolog predicates (Prolog standards conformance suite):
+https://github.com/LogtalkDotOrg/logtalk3/tree/master/tests/prolog
+
+For details on the lgtunit tool, see: [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/lgtunit/NOTES.md)
+
+For details on the testing automation script, see:
+https://logtalk.org/man/logtalk_tester.html
 
 Logtalk code metrics tool
 -------------------------
