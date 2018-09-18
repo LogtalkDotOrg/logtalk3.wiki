@@ -118,7 +118,34 @@ Logtalk includes diagram tools that can generate [.dot files](http://en.wikipedi
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/diagrams/NOTES.md)
 
-The file diagrams helps tracking file loading and file entity dependencies. The entity diagrams can document all entities on a source file or all entities on a library of source files, showing entity relations such as inheritance and usage information. The predicate call diagrams show call graphs with detailed predicate cross-referencing information. For large applications, there is also support for library loading and library entity dependency diagrams. See the `diagrams` tool in the current Logtalk distribution for details.
+This tool supports:
+
+* Library loading diagrams
+* Library dependency diagrams
+* File loading diagrams
+* File dependency diagrams
+* Inheritance diagrams
+* Entity cross-referencing diagrams
+* Predicate cross-referencing diagrams
+* Diagrams with links to source code repositories and API documentation
+* Linked diagrams for source code navigation from libraries to entities to predicates
+* Diagrams represented in Graphviz dot language
+* Exporting of diagrams to SVG, PDF, and other formats
+* User customization of diagram details
+
+The file diagrams helps tracking file loading and file entity dependencies. The entity diagrams can document all entities on a source file or all entities on a library of source files, showing entity relations such as inheritance and usage information. The predicate call diagrams show call graphs with detailed predicate cross-referencing information. For large applications, the support for library loading and library entity dependency diagrams helps understand application architecture.
+
+For an example of the use of links to code and documentation, see:
+https://logtalk.org/library/tools_inheritance_diagram.svg
+
+An example of linked diagrams (click on the zoom icons to navigate):
+https://logtalk.org/diagrams/zoom_example/tools_library_dependency_diagram.svg
+
+An example of using the diagrams tool with Prolog (SWI-Prolog library with links to code and documentation):
+https://logtalk.org/diagrams/swi_prolog_library_entity_diagram.svg
+
+Another example of using the diagrams tool with Prolog (SWI-Prolog pengines module predicate cross-referencing diagram):
+https://logtalk.org/diagrams/pengines_module_xref_diagram.pdf
 
 This tool can also be used, with some limitations, to generate diagrams for Prolog module applications.
 
