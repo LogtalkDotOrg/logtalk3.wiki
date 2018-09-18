@@ -26,7 +26,7 @@ Although not technically a developer tool, it is worth mentioning the Logtalk co
 * Lambda expression unclassified variables and mixed up variables
 * Singleton variables
 
-Additional checks are provided by the make and dead code scanner tools (described below).
+Additional checks are provided by the _make_ and _dead code scanner_ tools (described below).
 
 Logtalk make features
 ---------------------
