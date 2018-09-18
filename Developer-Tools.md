@@ -42,7 +42,9 @@ Logtalk provides built-in `logtalk_make/0-1` predicates (with handy top-level sh
 * User-defined make actions (e.g. running unit tests automatically when reloading modified files)
 * Cleaning of the dynamic binding caches
 
-For details on the make predicates and their top-level shortcuts, see [http://logtalk.org/manuals/refman/predicates/logtalk_make_0.html](http://logtalk.org/manuals/refman/predicates/logtalk_make_0.html) and
+For details on the make predicates and their top-level shortcuts, see:
+
+[http://logtalk.org/manuals/refman/predicates/logtalk_make_0.html](http://logtalk.org/manuals/refman/predicates/logtalk_make_0.html)
 [http://logtalk.org/manuals/refman/predicates/logtalk_make_1.html](http://logtalk.org/manuals/refman/predicates/logtalk_make_1.html)
 
 Logtalk assertions tool
