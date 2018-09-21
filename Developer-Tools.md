@@ -205,7 +205,21 @@ https://logtalk.org/man/logtalk_tester.html
 Logtalk code metrics tool
 -------------------------
 
-Logtalk includes an user-extensible code metrics tool, `code_metrics`:
+Logtalk includes an user-extensible code metrics tool, `code_metrics`. Several basic metrics are provided:
+
+* Halstead complexity
+* Cyclomatic complexity
+* Efferent coupling
+* Afferent coupling
+* Instability
+* Abstractness
+* Documentation
+* Source code size
+* Depth of Inheritance
+* Number of Clauses
+* Number of Rules
+
+The tool is extensible allowing users to define their own metrics. For details, see:
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/code_metrics/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/code_metrics/NOTES.md)
 
