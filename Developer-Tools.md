@@ -233,7 +233,7 @@ https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/embedding/NOTES.md
 Logtalk version management tools
 --------------------------------
 
-The Logtalk distribution includes a `logtalk_version_select` script that allows listing and switching between installed versions in POSIX systems.
+The Logtalk distribution includes a [`logtalk_version_select`](https://logtalk.org/man/logtalk_version_select.html) script that allows listing and switching between installed versions. 
 
 A Logtalk plugin for the `asdf` extendable version manager is also available at:
 
@@ -286,14 +286,3 @@ Notes: full paths should be used; no quotes should be used.
 Using PDT also **requires** specific Logtalk settings. The [`settings-sample.lgt`](https://github.com/LogtalkDotOrg/logtalk3/tree/master/settings-sample.lgt) file includes two sets of settings for PDT: a basic one and an extended one for allowing use of the SWI-Prolog graphical debugger for tracing Logtalk code. See the comments in the file on how to use settings files.
 
 Currently supported PDT features include consulting Logtalk source files, the source file outline (which requires the source code to be consulted first), and selecting a goal and searching for all declarations and definitions (you must select the whole goal and control-click on the selection).
-
-Version management
-------------------
-
-The Logtalk distribution includes a [`logtalk_version_select`](https://logtalk.org/man/logtalk_version_select.html) script that allows listing and switching between installed versions. 
-
-A Logtalk plugin for the `asdf` extendable version manager is also available at:
-
-https://github.com/LogtalkDotOrg/asdf-logtalk
-
-This plugin provides an alternative that can be useful to manage Logtalk versions when developing solutions that use other languages and tools that can also be handled by `asdf`.
