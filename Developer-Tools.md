@@ -223,6 +223,13 @@ A preliminary porting tool for plain Prolog code is available. See the `wrapper`
 
 [https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/wrapper/NOTES.md](https://github.com/LogtalkDotOrg/logtalk3/tree/master/tools/wrapper/NOTES.md)
 
+Logtalk embedding tools
+-----------------------
+
+Logtalk includes a set of helper scripts for embedding the Logtalk runtime and Logtalk applications using selected backend Prolog compilers. These scripts greatly simplify packaging and delivering of applications and can be used as basis for e.g. automatically generating executables and JAR files. For details see:
+
+https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/embedding/NOTES.md
+
 Integration with SWI-Prolog native tools
 ----------------------------------------
 
