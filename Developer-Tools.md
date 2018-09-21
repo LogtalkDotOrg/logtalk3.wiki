@@ -230,6 +230,17 @@ Logtalk includes a set of helper scripts for embedding the Logtalk runtime and L
 
 https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/embedding/NOTES.md
 
+Logtalk version management tools
+--------------------------------
+
+The Logtalk distribution includes a `logtalk_version_select` script that allows listing and switching between installed versions in POSIX systems.
+
+A Logtalk plugin for the `asdf` extendable version manager is also available at:
+
+https://github.com/LogtalkDotOrg/asdf-logtalk
+
+This plugin provides an alternative that can be useful to manage Logtalk versions when developing solutions that use other languages and tools that can also be handled by `asdf`.
+
 Integration with SWI-Prolog native tools
 ----------------------------------------
 
