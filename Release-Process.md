@@ -9,7 +9,7 @@ See the `NOTES.md` file in the directory for details. The main release script is
 
 https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/build_release.sh
 
-This script performs a git clone and builds the sources archive, the manuals archive, and all the installers with the exception of the Windows installer.
+This script performs a git clone and builds the sources archive, the manuals archive, the SWI-Prolog pack, and all the installers with the exception of the Windows installer.
 
 To build the Windows `.exe` installer requires a PC or a virtual machine running Windows 7 or later and using the Inno Setup script that is also included with the distribution:
 
