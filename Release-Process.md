@@ -17,5 +17,15 @@ https://github.com/LogtalkDotOrg/logtalk3/tree/master/scripts/windows
 
 The installers should be built and checked **before** tagging the stable release in case some installer issue is found.
 
-After tagging the stable release (and pushing the tag to GitHub), the stable release Docker image is generated using the script:
+After tagging the stable release (and pushing the tag to GitHub), the stable release Docker images are generated using the script at:
 
+https://github.com/LogtalkDotOrg/logtalk3/tree/master/scripts/docker
+
+To update the SWI-Prolog pack, start `swipl` and use the following queries:
+
+```
+?- pack_remove(logtalk).    % if installed
+...
+?- pack_install('http://logtalk.org/files/swi-prolog/packs/logtalk-3.XY.Z.tgz').
+...
+```
