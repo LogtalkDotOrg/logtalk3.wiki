@@ -15,6 +15,8 @@ To build the Windows `.exe` installer requires a PC or a virtual machine running
 
 https://github.com/LogtalkDotOrg/logtalk3/tree/master/scripts/windows
 
+Build the Windows `.exe` installer first before running the `build_release.sh` script and copy the installer to the script directory.
+
 The installers should be built and checked **before** tagging the stable release in case some installer issue is found.
 
 After tagging the stable release (and pushing the tag to GitHub), the stable release Docker images are generated using the script at:
