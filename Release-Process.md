@@ -1,7 +1,11 @@
 How to release a new stable version
 -----------------------------------
 
-The main release script is included with the distribution:
+The resources for release a new stable version are included in the distribution:
+
+https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts
+
+The main release script is:
 
 https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/build_release.sh
 
