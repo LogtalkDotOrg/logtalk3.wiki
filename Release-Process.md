@@ -5,7 +5,7 @@ The resources for release a new stable version are included in the distribution:
 
 https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts
 
-The main release script is:
+See the `NOTES.md` file in the directory for details. The main release script is:
 
 https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/build_release.sh
 
@@ -16,3 +16,6 @@ To build the Windows `.exe` installer requires a PC or a virtual machine running
 https://github.com/LogtalkDotOrg/logtalk3/tree/master/scripts/windows
 
 The installers should be built and checked **before** tagging the stable release in case some installer issue is found.
+
+After tagging the stable release (and pushing the tag to GitHub), the stable release Docker image is generated using the script:
+
