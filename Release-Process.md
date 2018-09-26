@@ -1,7 +1,7 @@
 How to release a new stable version
 -----------------------------------
 
-The resources for release a new stable version are included in the distribution:
+The resources for releasing a new stable version are included in the distribution:
 
 https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts
 
