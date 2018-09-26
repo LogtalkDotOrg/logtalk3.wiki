@@ -5,4 +5,7 @@ The main release script is included with the distribution:
 
 https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/build_release.sh
 
-This script builds the sources archive, the manuals archive, and all the installers with the exception of the Windows installer.
+This script performs a git clone and builds the sources archive, the manuals archive, and all the installers with the exception of the Windows installer.
+
+To build the Windows `.exe` installer requires a PC or a virtual machine running Windows 7 or later and using the Inno Setup script that is also included with the distribution:
+
