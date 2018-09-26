@@ -10,3 +10,5 @@ This script performs a git clone and builds the sources archive, the manuals arc
 To build the Windows `.exe` installer requires a PC or a virtual machine running Windows 7 or later and using the Inno Setup script that is also included with the distribution:
 
 https://github.com/LogtalkDotOrg/logtalk3/tree/master/scripts/windows
+
+The installers should be built and checked **before** tagging the stable release in case some installer issue is found.
