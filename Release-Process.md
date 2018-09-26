@@ -23,7 +23,7 @@ After tagging the stable release (and pushing the tag to GitHub), the stable rel
 
 https://github.com/LogtalkDotOrg/logtalk3/tree/master/scripts/docker
 
-To update the SWI-Prolog pack, start `swipl` and use the following queries (replace `XY.Z` with the version numbers):
+After uploading the generated archives, to update the SWI-Prolog pack, start `swipl` and use the following queries (replace `XY.Z` with the version numbers):
 
 ```
 ?- pack_remove(logtalk).    % if installed
