@@ -19,6 +19,13 @@ Build the Windows `.exe` installer first before running the `build_release.sh` s
 
 The installers should be built and checked **before** tagging the stable release in case some installer issue is found.
 
+The HTML and SVG versions of the API documentation are usually kept up-to-date using the scripts:
+
+https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/update_html_docs.sh
+https://github.com/LogtalkDotOrg/logtalk3/blob/master/scripts/update_svg_diagrams.sh
+
+The HTML version requires Sphinx with the Read the Docs theme installed.
+
 After tagging the stable release (and pushing the tag to GitHub), the stable release Docker images are generated using the script at:
 
 https://github.com/LogtalkDotOrg/logtalk3/tree/master/scripts/docker
