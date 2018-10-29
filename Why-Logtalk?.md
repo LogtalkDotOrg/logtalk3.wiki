@@ -115,7 +115,7 @@ The Logtalk code is as readable as the module code, provides the same performanc
 Portability
 -----------
 
-Logtalk is written in highly portable code and currently supports 12 backend Prolog systems. It can support any Prolog system that complies with official and de facto standards. Logtalk libraries and developer tools are also portable.
+Logtalk is written in highly portable code and currently supports 12 backend Prolog systems. It can support any Prolog system that complies with official and de facto core standards. Logtalk libraries and developer tools are also portable.
 
 In contrast, the ISO Prolog standard for modules is ignored (for sound reasons) by Prolog implementers. Worse, Prolog systems implementing a module system have significant differences that hinder portability. A few examples:
 
@@ -126,6 +126,8 @@ In contrast, the ISO Prolog standard for modules is ignored (for sound reasons) 
 * SICStus Prolog - operators are global
 * XSB - atom-based module system
 * ECLiPSe, SICStus Prolog, SWI-Prolog, YAP - predicate-based module system
+
+In addition, not all Prolog systems implemented modules. Examples include B-Prolog, CxProlog, GNU Prolog, and Qu-Prolog. Logtalk highly portable code works as-is and independently of the presence or absence of a module system.
 
 Key mechanisms
 --------------
