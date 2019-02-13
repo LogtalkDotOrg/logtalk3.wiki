@@ -1,4 +1,4 @@
-**NOTE: All the additional information that was previously available in this wiki have been moved to the Logtalk website.**
+**NOTE: All the additional information that was previously available in this wiki have been moved to the [Logtalk website](http://logtalk.org/).**
 
 
 Welcome to the Logtalk 3.x development wiki! Here you can browse and clone the Logtalk source code, report bugs, submit your contributions, and suggest enhancements.
